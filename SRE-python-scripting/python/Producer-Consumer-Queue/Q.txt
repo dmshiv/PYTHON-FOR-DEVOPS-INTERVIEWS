@@ -1,0 +1,139 @@
+Producer Consumer Queue (VERY common concurrency concept)
+
+This is important because MANY systems work like this:
+
+Producer	Consumer
+generates logs	processes logs
+receives requests	handles requests
+creates jobs	executes jobs
+
+Kubernetes, Kafka, RabbitMQ, monitoring pipelines — all use similar concepts.
+
+Problem
+
+Create:
+
+Producer thread → generates tasks
+Consumer thread → processes tasks
+
+Use:
+
+Queue
+
+to safely share data between threads.
+
+Why Queue important?
+
+Earlier:
+
+threads shared raw variable (counter)
+caused race condition
+
+Queue solves this safely.
+
+Python Queue is:
+
+Thread-safe
+
+VERY important.
+
+VERY IMPORTANT interview concepts
+1. Why Queue instead of list?
+
+Normal list:
+
+NOT thread-safe
+race conditions possible
+
+Queue:
+
+synchronized internally
+safe concurrent access
+2. What does Producer do?
+
+Creates work/tasks/jobs/events.
+
+Examples:
+
+incoming requests
+logs
+Kafka events
+monitoring alerts
+3. What does Consumer do?
+
+Processes work.
+
+Examples:
+
+alert processor
+notification sender
+job executor
+metrics pipeline
+4. Why queue.get() important?
+task_queue.get()
+
+Automatically:
+
+waits if queue empty
+prevents busy waiting
+
+VERY efficient.
+
+5. What does task_done() do?
+
+Marks:
+
+task processing completed
+
+Useful for:
+
+tracking unfinished tasks
+6. Why this important for SRE?
+
+Modern cloud systems use:
+
+queues
+async processing
+event-driven systems
+
+EVERYWHERE.
+
+VERY COMMON follow-up
+
+“What happens if producer faster than consumer?”
+
+Queue grows continuously.
+
+Possible problems:
+
+memory growth
+backlog
+latency increase
+
+VERY real production issue.
+
+Possible solutions
+
+You can discuss:
+
+bounded queue
+autoscaling consumers
+rate limiting
+backpressure
+
+Those sound VERY strong in interviews.
+
+EXTREMELY LIKELY follow-up
+
+“Where is this used in real systems?”
+
+Examples:
+
+Kafka consumers
+RabbitMQ workers
+Kubernetes controllers
+CI/CD pipelines
+monitoring systems
+async job queues
+
+VERY practical SRE topic.

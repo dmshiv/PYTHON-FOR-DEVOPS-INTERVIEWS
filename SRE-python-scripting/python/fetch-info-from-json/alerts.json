@@ -1,0 +1,59 @@
+{
+  "alerts": [
+    {
+      "service": "auth",
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "payment",
+      "severity": "WARNING"
+    },
+    {
+      "service": "database",
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "cache"
+    },
+    {
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "dns",
+      "severity": "INFO"
+    },
+    {
+      "service": "load-balancer",
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "vpn"
+    },
+    {
+      "severity": "WARNING"
+    },
+    {
+      "service": "storage",
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "kubernetes",
+      "severity": "WARNING"
+    },
+    {
+      "service": "redis",
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "firewall",
+      "severity": "INFO"
+    },
+    {
+      "severity": "CRITICAL"
+    },
+    {
+      "service": "nginx",
+      "severity": "CRITICAL"
+    }
+  ]
+}

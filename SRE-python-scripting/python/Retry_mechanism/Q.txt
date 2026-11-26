@@ -1,0 +1,40 @@
+Retry Mechanism with Exponential Backoff (VERY IMPORTANT SRE concept)
+
+This is HUGE in distributed systems.
+
+Real production systems constantly face:
+
+temporary API failures
+network glitches
+DNS hiccups
+rate limiting
+service overload
+
+SREs NEVER fail immediately.
+
+They retry intelligently.
+
+Problem
+
+Write Python script that:
+
+Calls website/API
+If request fails:
+retry 3 times
+Wait longer between retries:
+1 sec
+2 sec
+4 sec
+
+This is called:
+
+Exponential Backoff
+Why this matters
+
+Without backoff:
+
+retry storm happens
+overloaded service gets worse
+cascading failures occur
+
+Massive real-world SRE topic.

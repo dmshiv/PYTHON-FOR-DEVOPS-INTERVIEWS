@@ -1,0 +1,250 @@
+JSON/API Parsing (VERY common in SRE)
+
+Real SREs constantly interact with:
+
+monitoring APIs
+Kubernetes APIs
+AWS APIs
+internal services
+Problem
+
+You call an API and get this JSON response:
+
+{
+    "alerts": [
+        {"service": "auth", "severity": "CRITICAL"},
+        {"service": "db", "severity": "WARNING"},
+        {"service": "payment", "severity": "CRITICAL"},
+        {"service": "cache", "severity": "INFO"}
+    ]
+}
+
+Write Python script to:
+
+Parse JSON
+Count CRITICAL alerts
+Print affected services
+
+Expected output:
+
+Total CRITICAL alerts: 2
+
+Affected services:
+auth
+payment
+
+If the interviewer asks:
+
+"Why did you use .get() instead of []?"
+
+A good answer is:
+
+"[] raises a KeyError if the key is missing. .get() safely returns 
+None or a default value, making the script more robust when 
+processing API or JSON data that may not always contain every field."
+
+
+when to use [ ] and get()
+
+Case 1: You control the data (Use [])
+
+Suppose you wrote this JSON yourself:
+
+{
+  "alerts": [
+    {
+      "severity": "CRITICAL",
+      "service": "auth"
+    }
+  ]
+}
+
+If "severity" is missing, that's a bug in your program.
+
+So you want Python to crash.
+
+if alert["severity"] == "CRITICAL":
+
+If "severity" doesn't exist:
+
+KeyError: 'severity'
+
+Good! You immediately know your data is wrong.
+
+Case 2: Data comes from an API (Use .get())
+
+Suppose Google Cloud returns:
+
+{
+  "service": "auth"
+}
+
+The "severity" field is missing because:
+
+API changed
+Data is incomplete
+One record is malformed
+
+Do you want your entire monitoring script to stop?
+
+Probably no.
+
+Instead:
+
+if alert.get("severity") == "CRITICAL":
+
+returns None.
+
+The alert is skipped.
+
+The rest of the alerts are still processed.
+
+
+### to find skipped alerts too 
+
+Line 1
+for index, alert in enumerate(data.get("alerts", []), start=1):
+
+Normally, if you write:
+
+for alert in data.get("alerts", []):
+
+Python gives you only the alert:
+
+alert = {"service":"auth","severity":"CRITICAL"}
+
+You don't know whether it's the 1st, 2nd, or 10th alert.
+
+enumerate() gives you both
+
+It returns:
+
+the index (position)
+the actual alert
+
+It's equivalent to:
+
+Index      Alert
+-----      ------------------------------
+1          {"service":"auth","severity":"CRITICAL"}
+2          {"service":"db"}
+3          {"service":"payment","severity":"WARNING"}
+4          {"service":"cache"}
+
+So the loop runs like this:
+
+First iteration
+index = 1
+
+alert = {
+    "service": "auth",
+    "severity": "CRITICAL"
+}
+Second iteration
+index = 2
+
+alert = {
+    "service": "db"
+}
+Third iteration
+index = 3
+
+alert = {
+    "service": "payment",
+    "severity": "WARNING"
+}
+Fourth iteration
+index = 4
+
+alert = {
+    "service": "cache"
+}
+Next line
+if "severity" not in alert:
+
+Python asks:
+
+"Does this dictionary contain the key severity?"
+
+For Alert #1:
+
+{
+    "service": "auth",
+    "severity": "CRITICAL"
+}
+
+Answer:
+
+Yes
+
+So the if is False, and Python continues.
+
+For Alert #2:
+
+{
+    "service": "db"
+}
+
+Python asks:
+
+Is "severity" in this dictionary?
+
+Answer:
+
+No
+
+So the condition becomes:
+
+if True:
+
+Now Python enters the block.
+
+Then
+print(f"Skipped Alert #{index}: Missing 'severity' field.")
+
+Since index = 2, it prints:
+
+Skipped Alert #2: Missing 'severity' field.
+Then
+skipped_alerts += 1
+
+Suppose initially:
+
+skipped_alerts = 0
+
+Now it becomes:
+
+skipped_alerts = 1
+Then
+continue
+
+This is the important part.
+
+continue means:
+
+"Stop processing this alert and immediately go to the next one."
+
+So Python doesn't execute:
+
+
+##diff between json vs python object 
+
+// {
+//     "alerts": [
+//         {"service": "auth", "severity": "CRITICAL"},
+//         {"service": "db", "severity": "WARNING"},
+//         {"service": "payment", "severity": "CRITICAL"},
+//         {"service": "cache", "severity": "INFO"}
+//     ]
+// }
+
+// how this looks like after python converting to a Python dictionary
+
+// {'alerts': [
+// #     {'service': 'auth', 'severity': 'CRITICAL'},
+// #     {'service': 'db', 'severity': 'WARNING'},
+// #     {'service': 'payment', 'severity': 'CRITICAL'},
+// #     {'service': 'cache', 'severity': 'INFO'}
+// # ]}
+
+// just removes " " and replace  ' '

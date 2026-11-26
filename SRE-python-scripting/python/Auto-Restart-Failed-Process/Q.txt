@@ -1,0 +1,83 @@
+Auto Restart Failed Process (VERY REALISTIC)
+
+This is classic SRE work.
+
+Problem
+
+Write Python script that:
+
+Checks whether process is running
+If NOT running:
+restart process automatically
+
+Example:
+
+nginx
+redis
+custom app
+monitoring agent
+Why this matters
+
+Real SRE responsibility:
+
+self-healing systems
+reduce downtime
+automated remediation
+
+VERY aligned with SRE philosophy.
+
+
+VERY IMPORTANT interview concepts
+1. Why psutil.process_iter()?
+psutil.process_iter()
+
+Efficiently iterates running Linux processes.
+
+Common SRE automation usage.
+
+2. Why exceptions during iteration?
+
+Processes may:
+
+terminate suddenly
+become inaccessible
+enter zombie state
+
+Real systems highly dynamic.
+
+3. Why self-healing important?
+
+Instead of:
+
+waiting for human intervention
+
+System:
+
+auto-recovers
+reduces downtime
+improves availability
+
+CORE SRE philosophy.
+
+4. Why subprocess.run()?
+
+Allows Python to execute:
+
+Linux commands
+systemctl
+kubectl
+AWS CLI
+Terraform
+
+VERY common in SRE automation.
+
+5. What does check=True do?
+check=True
+
+Raises exception if command fails.
+
+Without it:
+
+failures may go unnoticed
+
+VERY important for reliable automation.

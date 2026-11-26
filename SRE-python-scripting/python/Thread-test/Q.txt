@@ -1,0 +1,32 @@
+Multithreading Health Checker (VERY valuable for SRE interviews)
+
+This is where interview difficulty starts increasing.
+
+Real SRE systems monitor:
+
+hundreds of servers
+thousands of endpoints
+many APIs simultaneously
+
+Sequential checks become too slow.
+
+So we use:
+
+Threads
+Problem
+
+Check multiple websites concurrently using threads.
+
+Instead of:
+
+check google
+wait
+check github
+wait
+check amazon
+
+we do:
+
+check all simultaneously
+
+Much faster.
