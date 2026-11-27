@@ -1,8 +1,9 @@
-def is_valid_ip(ip):
-    parts = ip.split(".")
-    if len(parts) != 4:
-        return False
-    return all(part.isdigit() and 0 <= int(part) <= 255 for part in parts)
+import ipaddress
 
-print(is_valid_ip("192.168.1.1"))  # True
-print(is_valid_ip("256.0.0.1"))    # False
+ip = input("Enter IP address: ")
+
+try:
+    ipaddress.ip_address(ip)
+    print("Valid IP address")
+except ValueError:
+    print("Invalid IP address")
