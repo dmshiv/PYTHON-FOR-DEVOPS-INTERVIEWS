@@ -79,29 +79,3 @@ num = [1,2,3,4]
 Squaring_num = list(map(sqaure ,num))
 print (Squaring_num)
 
-#print only even numbers 
-
-num = [1,2,3,4,5,6,7,8,9,10]
-
-even_num = list(filter(lambda x : x % 2 == 0 ,num ))
-print (even_num)
-
-
-#only only old num
-
-numbers = [1, 2, 3, 4, 5, 6]
-
-odd_numbers = list(filter(lambda x: x % 2 != 0, numbers))
-
-print(odd_numbers)
-
-##ok now find odd and sqaure them 
-
-numbers = [1, 2, 3, 4, 5, 6]
-
-odd_numbers = list(filter(lambda x: x % 2 != 0, numbers))
-
-print(odd_numbers)
-
-sqauing_odd = [ x**2 for x in odd_numbers     ]
-print (sqauing_odd)
