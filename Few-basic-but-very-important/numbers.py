@@ -1,7 +1,7 @@
-Reverse numbers *** asked in VISA int
+#Reverse numbers *** asked in VISA int
 
 
-Find a num in list 
+#Find a num in list 
 
 x = [1,2,3,4]
 if 4 in x:
@@ -9,16 +9,13 @@ if 4 in x:
 else:
     print("no")
 
-
-
-
-
+#print numbers in reverse order with for
 
 for number in range(10, 0, -1):
     print(number)
 
 
-#prints 10…1  # -1 each time
+#out 10…1  # -1 each time
 
 for num in range (1,100):
  print(num)
@@ -38,7 +35,7 @@ for num in range (0,11,2):
 
 ##prints 2 ,4….10
 
-Same but in while
+#Same 1...100 and 100....1 but in while
 
 c = 0
 while c < 100:
@@ -54,7 +51,7 @@ while c > 0:
 
 #prints 100…1   ##reverse 
 
-Break
+#Break
 
 for num in range (1, 10):
     if num == 6:
@@ -65,20 +62,40 @@ for num in range (1, 10):
 #1…..5 
 
 
-Continue
+#Continue
 
 for num in range (1, 11):
     if num % 2 == 0:
       continue
     print (num)   
 
-#1,3,5…
+#what contunue does id removes 2,4,6...and prints remaning 1,3,5...
 
-Pass
+#Pass
 
-for i in range(5):
-    if i == 2:
-        pass    #doesnt execute 
+for i in range (1,11):
+    if i % 2 ==0:
+        pass
+        
     print(i)
 
-#does nothing yet pass to next print (i)
+#out = 1......10 pass doesnt execute anything 
+
+##**print even and odd numbers 
+
+for i in range (1,11):
+    if i % 2 ==0:
+        print(i)
+#out : 2,4,.....
+
+##odd? use continue 
+
+for i in range(1, 101):
+    if i % 2 == 0:
+        continue
+    print(i)
+
+
+
+
+
