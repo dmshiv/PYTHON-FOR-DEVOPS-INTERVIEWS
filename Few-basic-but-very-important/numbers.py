@@ -94,7 +94,8 @@ for i in range(1, 101):
     if i % 2 == 0:
         continue
     print(i)
-
+#out: continue captures remainders with 0 thats 2,4,6.....
+#and removes them and prints remianing which r 1 3,5 ....odds  
 
 
 
