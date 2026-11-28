@@ -1,10 +1,8 @@
-numbers = [1, 2, 5, 6, 7, 3, 8, 5]
+#find duplicate numbers 
+num = [1, 2, 2, 5, 7, 3, 8, 5]
 
-for num in numbers:
-    if numbers.count(num) > 1:
-
-#print(numbers.count(5)) 2 times and thats > 1 so mark it has duplicte 
-
-
-        print(num)
-        break
+for i in range(len(num)):
+    for j in range(i+1,len(num)):
+        if num[i] == num[j]:
+            print (f" Duplicate numbers in list = {num[i]}  ")
+        
