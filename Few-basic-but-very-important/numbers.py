@@ -1,0 +1,84 @@
+Reverse numbers *** asked in VISA int
+
+
+Find a num in list 
+
+x = [1,2,3,4]
+if 4 in x:
+    print("yes")
+else:
+    print("no")
+
+
+
+
+
+
+for number in range(10, 0, -1):
+    print(number)
+
+
+#prints 10…1  # -1 each time
+
+for num in range (1,100):
+ print(num)
+
+#prints 1…99
+
+for num in range (100):
+ print(num)
+
+#prints 0…99
+
+
+##hop counts
+
+for num in range (0,11,2):
+ print(num)
+
+##prints 2 ,4….10
+
+Same but in while
+
+c = 0
+while c < 100:
+  print (c)
+  c = c+1
+
+#prints 1…100
+
+c = 100
+while c > 0:
+  print (c)
+  c = c-1
+
+#prints 100…1   ##reverse 
+
+Break
+
+for num in range (1, 10):
+    if num == 6:
+     break
+    print (num)   
+
+    
+#1…..5 
+
+
+Continue
+
+for num in range (1, 11):
+    if num % 2 == 0:
+      continue
+    print (num)   
+
+#1,3,5…
+
+Pass
+
+for i in range(5):
+    if i == 2:
+        pass    #doesnt execute 
+    print(i)
+
+#does nothing yet pass to next print (i)
