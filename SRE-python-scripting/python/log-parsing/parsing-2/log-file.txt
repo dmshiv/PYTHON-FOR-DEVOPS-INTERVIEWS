@@ -1,0 +1,7 @@
+log_data = """
+2026-05-19 04:12:01,102 [INFO] IP:192.168.1.55 Status:200 URL:/api/v1/devices
+2026-05-19 04:12:03,415 [ERROR] IP:10.0.4.12 Status:500 URL:/api/v1/telemetry
+2026-05-19 04:12:05,891 [WARN] IP:192.168.1.55 Status:404 URL:/api/v1/missing
+2026-05-19 04:12:06,112 [ERROR] IP:10.0.4.12 Status:500 URL:/api/v1/telemetry
+2026-05-19 04:12:09,001 [ERROR] IP:172.16.25.4 Status:500 URL:/api/v1/auth
+"""

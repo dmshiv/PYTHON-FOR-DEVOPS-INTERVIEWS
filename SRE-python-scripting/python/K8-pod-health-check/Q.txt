@@ -1,0 +1,100 @@
+Kubernetes Automation Script (VERY HIGH VALUE)
+
+This is EXACTLY the kind of scripting Cisco SRE interviewers like.
+
+Problem
+
+Write Python script that:
+
+Runs:
+kubectl get pods
+Finds pods in:
+CrashLoopBackOff
+
+or
+
+Error
+Prints unhealthy pod names.
+Why this is IMPORTANT
+
+Real SRE work:
+
+detect unhealthy pods
+automate remediation
+reduce manual toil
+
+This directly aligns with your resume:
+
+EKS
+Kubernetes
+automation-first SRE
+
+
+1. Why subprocess?
+import subprocess
+
+Allows Python automation around:
+
+kubectl
+aws cli
+terraform
+linux commands
+
+SUPER common in SRE automation.
+
+2. Why capture_output=True?
+capture_output=True
+
+Captures terminal output into Python variable.
+
+Without it:
+
+output only prints to terminal
+script cannot process it
+3. Why text=True?
+
+Converts:
+
+bytes → string
+
+Makes parsing easier.
+
+4. Why splitlines()?
+
+Turns multiline output into iterable list.
+
+Example:
+
+pod1 Running
+pod2 Error
+
+becomes:
+
+["pod1 Running", "pod2 Error"]
+5. Why automate this?
+
+Manual monitoring:
+
+slow
+error-prone
+not scalable
+
+SREs automate repetitive operational work.
+
+EXTREMELY LIKELY interviewer follow-up
+
+“How would you auto-restart unhealthy pods?”
+
+Possible answer:
+
+kubectl delete pod <pod-name>
+
+Kubernetes automatically recreates pod via Deployment/ReplicaSet.
+
+VERY important concept.
+
+“How did your script know cluster location?”
+
+Strong answer:
+
+“The Python script itself doesn’t know the cluster location. It invokes kubectl using subprocess. kubectl reads cluster endpoint and credentials from kubeconfig, usually located in ~/.kube/config, and then communicates with the Kubernetes API server.”

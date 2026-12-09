@@ -1,0 +1,42 @@
+Regex Log Parsing (HIGHLY valuable for SRE)
+
+Real SREs constantly parse:
+
+nginx logs
+application logs
+security logs
+Kubernetes logs
+
+using:
+
+Regular Expressions (Regex)
+Problem
+
+You have logs like:
+
+2026-05-20 10:15:22 ERROR Database connection failed
+2026-05-20 10:15:25 INFO User login successful
+2026-05-20 10:15:30 ERROR Timeout while calling API
+
+Write Python script to:
+
+Extract ONLY timestamps from ERROR logs
+Print them
+
+Expected output:
+
+2026-05-20 10:15:22
+2026-05-20 10:15:30
+Why regex important?
+
+Without regex:
+
+parsing complex logs becomes messy
+
+Regex helps:
+
+extract patterns
+validate formats
+search efficiently
+
+SUPER common in SRE interviews.

@@ -1,0 +1,32 @@
+CPU Usage Monitor Script (EXTREMELY common SRE question)
+
+This is REAL SRE work.
+
+Monitoring:
+
+CPU
+memory
+disk
+pod health
+
+is daily SRE life.
+
+Problem
+
+Write a Python script that:
+
+Checks CPU usage
+Prints current CPU %
+Alerts if CPU > 80%
+
+Expected output:
+
+Current CPU Usage: 34%
+
+CPU usage normal
+
+OR
+
+Current CPU Usage: 91%
+
+WARNING: High CPU Usage!

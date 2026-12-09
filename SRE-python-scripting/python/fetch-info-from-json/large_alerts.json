@@ -1,0 +1,4009 @@
+{
+    "alerts": [
+        {
+            "id": 1,
+            "timestamp": "2026-07-03T00:00:00Z",
+            "service": "cdn",
+            
+            "message": "Memory leak detected",
+            "affected_users": 4301,
+            "resolution_time_seconds": 1861,
+            "status": "closed",
+            "incident_id": "INC-01000",
+            "retry_count": 5,
+            "tags": [
+                "escalated",
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 2,
+            "timestamp": "2026-07-03T01:01:01Z",
+            "service": "cdn",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 6294,
+            "resolution_time_seconds": 419,
+            "status": "closed",
+            "incident_id": "INC-01001",
+            "retry_count": 10,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "escalated"
+            ]
+        },
+        {
+            "id": 3,
+            "timestamp": "2026-07-03T02:02:02Z",
+            "service": "sms",
+            "severity": "CRITICAL",
+            "message": "Service unavailable",
+            "affected_users": 9883,
+            "resolution_time_seconds": 2807,
+            "status": "open",
+            "incident_id": "INC-01002",
+            "retry_count": 2,
+            "tags": [
+                "production",
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 4,
+            "timestamp": "2026-07-03T03:03:03Z",
+            "service": "cdn",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 6944,
+            "resolution_time_seconds": 1860,
+            "status": "open",
+            "incident_id": "INC-01003",
+            "retry_count": 9,
+            "tags": [
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 5,
+            "timestamp": "2026-07-03T04:04:04Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 2978,
+            "resolution_time_seconds": 1761,
+            "status": "open",
+            "incident_id": "INC-01004",
+            "retry_count": 10,
+            "tags": [
+                "critical",
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 6,
+            "timestamp": "2026-07-03T05:05:05Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 32,
+            "resolution_time_seconds": 3331,
+            "status": "closed",
+            "incident_id": "INC-01005",
+            "retry_count": 1,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 7,
+            "timestamp": "2026-07-03T06:06:06Z",
+            "service": "web",
+            "severity": "WARNING",
+            "message": "Disk space low",
+            "affected_users": 5100,
+            "resolution_time_seconds": 1800,
+            "status": "pending",
+            "incident_id": "INC-01006",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 8,
+            "timestamp": "2026-07-03T07:07:07Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 2980,
+            "resolution_time_seconds": 1592,
+            "status": "open",
+            "incident_id": "INC-01007",
+            "retry_count": 9,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 9,
+            "timestamp": "2026-07-03T08:08:08Z",
+            "service": "sms",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 333,
+            "resolution_time_seconds": 2310,
+            "status": "open",
+            "incident_id": "INC-01008",
+            "retry_count": 6,
+            "tags": [
+                "escalated",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 10,
+            "timestamp": "2026-07-03T09:09:09Z",
+            "service": "web",
+            "severity": "CRITICAL",
+            "message": "Request rate exceeded",
+            "affected_users": 5109,
+            "resolution_time_seconds": 3508,
+            "status": "closed",
+            "incident_id": "INC-01009",
+            "retry_count": 7,
+            "tags": [
+                "production",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 11,
+            "timestamp": "2026-07-03T10:10:10Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 8416,
+            "resolution_time_seconds": 962,
+            "status": "open",
+            "incident_id": "INC-01010",
+            "retry_count": 7,
+            "tags": [
+                "staging",
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 12,
+            "timestamp": "2026-07-03T11:11:11Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Authentication failed",
+            "affected_users": 9558,
+            "resolution_time_seconds": 3575,
+            "status": "pending",
+            "incident_id": "INC-01011",
+            "retry_count": 10,
+            "tags": [
+                "escalated",
+                "production"
+            ]
+        },
+        {
+            "id": 13,
+            "timestamp": "2026-07-03T12:12:12Z",
+            "service": "web",
+            "severity": "WARNING",
+            "message": "Authentication failed",
+            "affected_users": 3796,
+            "resolution_time_seconds": 617,
+            "status": "open",
+            "incident_id": "INC-01012",
+            "retry_count": 10,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 14,
+            "timestamp": "2026-07-03T13:13:13Z",
+            "service": "db",
+            "severity": "ERROR",
+            "message": "Network latency high",
+            "affected_users": 6934,
+            "resolution_time_seconds": 2571,
+            "status": "open",
+            "incident_id": "INC-01013",
+            "retry_count": 6,
+            "tags": [
+                "staging",
+                "production"
+            ]
+        },
+        {
+            "id": 15,
+            "timestamp": "2026-07-03T14:14:14Z",
+            "service": "cdn",
+            "severity": "INFO",
+            "message": "Network latency high",
+            "affected_users": 7786,
+            "resolution_time_seconds": 784,
+            "status": "open",
+            "incident_id": "INC-01014",
+            "retry_count": 0,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 16,
+            "timestamp": "2026-07-03T15:15:15Z",
+            "service": "queue",
+            "severity": "ERROR",
+            "message": "Disk space low",
+            "affected_users": 584,
+            "resolution_time_seconds": 1807,
+            "status": "closed",
+            "incident_id": "INC-01015",
+            "retry_count": 3,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 17,
+            "timestamp": "2026-07-03T16:16:16Z",
+            "service": "auth",
+            "severity": "INFO",
+            "message": "High CPU usage",
+            "affected_users": 9513,
+            "resolution_time_seconds": 3591,
+            "status": "pending",
+            "incident_id": "INC-01016",
+            "retry_count": 2,
+            "tags": [
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 18,
+            "timestamp": "2026-07-03T17:17:17Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 6025,
+            "resolution_time_seconds": 2584,
+            "status": "closed",
+            "incident_id": "INC-01017",
+            "retry_count": 6,
+            "tags": [
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 19,
+            "timestamp": "2026-07-03T18:18:18Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Authentication failed",
+            "affected_users": 5600,
+            "resolution_time_seconds": 885,
+            "status": "pending",
+            "incident_id": "INC-01018",
+            "retry_count": 7,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 20,
+            "timestamp": "2026-07-03T19:19:19Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "High CPU usage",
+            "affected_users": 2771,
+            "resolution_time_seconds": 1422,
+            "status": "pending",
+            "incident_id": "INC-01019",
+            "retry_count": 7,
+            "tags": [
+                "escalated",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 21,
+            "timestamp": "2026-07-03T20:20:20Z",
+            "service": "email",
+            "severity": "ERROR",
+            "message": "Disk space low",
+            "affected_users": 3940,
+            "resolution_time_seconds": 918,
+            "status": "open",
+            "incident_id": "INC-01020",
+            "retry_count": 1,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 22,
+            "timestamp": "2026-07-03T21:21:21Z",
+            "service": "api",
+            "severity": "WARNING",
+            "message": "Database sync failed",
+            "affected_users": 4486,
+            "resolution_time_seconds": 2924,
+            "status": "open",
+            "incident_id": "INC-01021",
+            "retry_count": 0,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 23,
+            "timestamp": "2026-07-03T22:22:22Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Request rate exceeded",
+            "affected_users": 4714,
+            "resolution_time_seconds": 1763,
+            "status": "open",
+            "incident_id": "INC-01022",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 24,
+            "timestamp": "2026-07-03T23:23:23Z",
+            "service": "sms",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 9916,
+            "resolution_time_seconds": 2265,
+            "status": "closed",
+            "incident_id": "INC-01023",
+            "retry_count": 1,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 25,
+            "timestamp": "2026-07-03T00:24:24Z",
+            "service": "auth",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 5708,
+            "resolution_time_seconds": 313,
+            "status": "pending",
+            "incident_id": "INC-01024",
+            "retry_count": 6,
+            "tags": [
+                "auto-resolved",
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 26,
+            "timestamp": "2026-07-03T01:25:25Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "High CPU usage",
+            "affected_users": 1770,
+            "resolution_time_seconds": 3280,
+            "status": "closed",
+            "incident_id": "INC-01025",
+            "retry_count": 2,
+            "tags": [
+                "production",
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 27,
+            "timestamp": "2026-07-03T02:26:26Z",
+            "service": "email",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 318,
+            "resolution_time_seconds": 2635,
+            "status": "open",
+            "incident_id": "INC-01026",
+            "retry_count": 4,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 28,
+            "timestamp": "2026-07-03T03:27:27Z",
+            "service": "cache",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 6047,
+            "resolution_time_seconds": 3188,
+            "status": "pending",
+            "incident_id": "INC-01027",
+            "retry_count": 1,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 29,
+            "timestamp": "2026-07-03T04:28:28Z",
+            "service": "monitoring",
+            "severity": "INFO",
+            "message": "Network latency high",
+            "affected_users": 4778,
+            "resolution_time_seconds": 368,
+            "status": "pending",
+            "incident_id": "INC-01028",
+            "retry_count": 5,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 30,
+            "timestamp": "2026-07-03T05:29:29Z",
+            "service": "cache",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 4779,
+            "resolution_time_seconds": 2334,
+            "status": "open",
+            "incident_id": "INC-01029",
+            "retry_count": 4,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 31,
+            "timestamp": "2026-07-03T06:30:30Z",
+            "service": "api",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 1518,
+            "resolution_time_seconds": 2462,
+            "status": "pending",
+            "incident_id": "INC-01030",
+            "retry_count": 6,
+            "tags": [
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 32,
+            "timestamp": "2026-07-03T07:31:31Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 4245,
+            "resolution_time_seconds": 1461,
+            "status": "pending",
+            "incident_id": "INC-01031",
+            "retry_count": 0,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 33,
+            "timestamp": "2026-07-03T08:32:32Z",
+            "service": "cache",
+            "severity": "ERROR",
+            "message": "Authentication failed",
+            "affected_users": 9680,
+            "resolution_time_seconds": 1056,
+            "status": "closed",
+            "incident_id": "INC-01032",
+            "retry_count": 3,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 34,
+            "timestamp": "2026-07-03T09:33:33Z",
+            "service": "cdn",
+            "severity": "WARNING",
+            "message": "Request rate exceeded",
+            "affected_users": 4720,
+            "resolution_time_seconds": 3487,
+            "status": "open",
+            "incident_id": "INC-01033",
+            "retry_count": 10,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 35,
+            "timestamp": "2026-07-03T10:34:34Z",
+            "service": "web",
+            "severity": "ERROR",
+            "message": "Service unavailable",
+            "affected_users": 1824,
+            "resolution_time_seconds": 2879,
+            "status": "pending",
+            "incident_id": "INC-01034",
+            "retry_count": 10,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 36,
+            "timestamp": "2026-07-03T11:35:35Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 5247,
+            "resolution_time_seconds": 2598,
+            "status": "closed",
+            "incident_id": "INC-01035",
+            "retry_count": 5,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 37,
+            "timestamp": "2026-07-03T12:36:36Z",
+            "service": "web",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 1376,
+            "resolution_time_seconds": 1140,
+            "status": "closed",
+            "incident_id": "INC-01036",
+            "retry_count": 4,
+            "tags": [
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 38,
+            "timestamp": "2026-07-03T13:37:37Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 9850,
+            "resolution_time_seconds": 1755,
+            "status": "open",
+            "incident_id": "INC-01037",
+            "retry_count": 0,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 39,
+            "timestamp": "2026-07-03T14:38:38Z",
+            "service": "storage",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 1913,
+            "resolution_time_seconds": 571,
+            "status": "pending",
+            "incident_id": "INC-01038",
+            "retry_count": 3,
+            "tags": [
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 40,
+            "timestamp": "2026-07-03T15:39:39Z",
+            "service": "queue",
+            "severity": "CRITICAL",
+            "message": "Service unavailable",
+            "affected_users": 4743,
+            "resolution_time_seconds": 1506,
+            "status": "pending",
+            "incident_id": "INC-01039",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 41,
+            "timestamp": "2026-07-03T16:40:40Z",
+            "service": "web",
+            "severity": "ERROR",
+            "message": "Network latency high",
+            "affected_users": 4770,
+            "resolution_time_seconds": 3063,
+            "status": "pending",
+            "incident_id": "INC-01040",
+            "retry_count": 6,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 42,
+            "timestamp": "2026-07-03T17:41:41Z",
+            "service": "storage",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 6523,
+            "resolution_time_seconds": 2506,
+            "status": "pending",
+            "incident_id": "INC-01041",
+            "retry_count": 8,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 43,
+            "timestamp": "2026-07-03T18:42:42Z",
+            "service": "web",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 4860,
+            "resolution_time_seconds": 2842,
+            "status": "closed",
+            "incident_id": "INC-01042",
+            "retry_count": 3,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 44,
+            "timestamp": "2026-07-03T19:43:43Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 1659,
+            "resolution_time_seconds": 60,
+            "status": "open",
+            "incident_id": "INC-01043",
+            "retry_count": 4,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 45,
+            "timestamp": "2026-07-03T20:44:44Z",
+            "service": "db",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 7712,
+            "resolution_time_seconds": 1200,
+            "status": "open",
+            "incident_id": "INC-01044",
+            "retry_count": 3,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 46,
+            "timestamp": "2026-07-03T21:45:45Z",
+            "service": "sms",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 8512,
+            "resolution_time_seconds": 367,
+            "status": "open",
+            "incident_id": "INC-01045",
+            "retry_count": 3,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 47,
+            "timestamp": "2026-07-03T22:46:46Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "Service unavailable",
+            "affected_users": 1906,
+            "resolution_time_seconds": 1889,
+            "status": "pending",
+            "incident_id": "INC-01046",
+            "retry_count": 1,
+            "tags": [
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 48,
+            "timestamp": "2026-07-03T23:47:47Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Service unavailable",
+            "affected_users": 2497,
+            "resolution_time_seconds": 3291,
+            "status": "open",
+            "incident_id": "INC-01047",
+            "retry_count": 1,
+            "tags": [
+                "staging",
+                "escalated",
+                "production"
+            ]
+        },
+        {
+            "id": 49,
+            "timestamp": "2026-07-03T00:48:48Z",
+            "service": "sms",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 4823,
+            "resolution_time_seconds": 3463,
+            "status": "pending",
+            "incident_id": "INC-01048",
+            "retry_count": 0,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 50,
+            "timestamp": "2026-07-03T01:49:49Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Service unavailable",
+            "affected_users": 5981,
+            "resolution_time_seconds": 1440,
+            "status": "pending",
+            "incident_id": "INC-01049",
+            "retry_count": 6,
+            "tags": [
+                "auto-resolved",
+                "staging",
+                "critical"
+            ]
+        },
+        {
+            "id": 51,
+            "timestamp": "2026-07-03T02:50:50Z",
+            "service": "cdn",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 4495,
+            "resolution_time_seconds": 2228,
+            "status": "open",
+            "incident_id": "INC-01050",
+            "retry_count": 10,
+            "tags": [
+                "staging",
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 52,
+            "timestamp": "2026-07-03T03:51:51Z",
+            "service": "monitoring",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 2706,
+            "resolution_time_seconds": 89,
+            "status": "pending",
+            "incident_id": "INC-01051",
+            "retry_count": 8,
+            "tags": [
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 53,
+            "timestamp": "2026-07-03T04:52:52Z",
+            "service": "db",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 435,
+            "resolution_time_seconds": 3408,
+            "status": "open",
+            "incident_id": "INC-01052",
+            "retry_count": 9,
+            "tags": [
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 54,
+            "timestamp": "2026-07-03T05:53:53Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 7953,
+            "resolution_time_seconds": 2336,
+            "status": "closed",
+            "incident_id": "INC-01053",
+            "retry_count": 10,
+            "tags": [
+                "escalated",
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 55,
+            "timestamp": "2026-07-03T06:54:54Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Authentication failed",
+            "affected_users": 1427,
+            "resolution_time_seconds": 915,
+            "status": "closed",
+            "incident_id": "INC-01054",
+            "retry_count": 5,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 56,
+            "timestamp": "2026-07-03T07:55:55Z",
+            "service": "cache",
+            "severity": "CRITICAL",
+            "message": "Service unavailable",
+            "affected_users": 9791,
+            "resolution_time_seconds": 2001,
+            "status": "pending",
+            "incident_id": "INC-01055",
+            "retry_count": 4,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 57,
+            "timestamp": "2026-07-03T08:56:56Z",
+            "service": "web",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 8371,
+            "resolution_time_seconds": 2926,
+            "status": "open",
+            "incident_id": "INC-01056",
+            "retry_count": 4,
+            "tags": [
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 58,
+            "timestamp": "2026-07-03T09:57:57Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 1492,
+            "resolution_time_seconds": 1257,
+            "status": "closed",
+            "incident_id": "INC-01057",
+            "retry_count": 5,
+            "tags": [
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 59,
+            "timestamp": "2026-07-03T10:58:58Z",
+            "service": "cdn",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 4403,
+            "resolution_time_seconds": 1088,
+            "status": "open",
+            "incident_id": "INC-01058",
+            "retry_count": 5,
+            "tags": [
+                "production",
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 60,
+            "timestamp": "2026-07-03T11:59:59Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Network latency high",
+            "affected_users": 258,
+            "resolution_time_seconds": 1952,
+            "status": "open",
+            "incident_id": "INC-01059",
+            "retry_count": 8,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 61,
+            "timestamp": "2026-07-03T12:00:00Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "Connection timeout",
+            "affected_users": 4674,
+            "resolution_time_seconds": 381,
+            "status": "closed",
+            "incident_id": "INC-01060",
+            "retry_count": 10,
+            "tags": [
+                "production",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 62,
+            "timestamp": "2026-07-03T13:01:01Z",
+            "service": "payment",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 3727,
+            "resolution_time_seconds": 3373,
+            "status": "open",
+            "incident_id": "INC-01061",
+            "retry_count": 8,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 63,
+            "timestamp": "2026-07-03T14:02:02Z",
+            "service": "auth",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 3157,
+            "resolution_time_seconds": 986,
+            "status": "pending",
+            "incident_id": "INC-01062",
+            "retry_count": 10,
+            "tags": [
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 64,
+            "timestamp": "2026-07-03T15:03:03Z",
+            "service": "queue",
+            "severity": "ERROR",
+            "message": "Authentication failed",
+            "affected_users": 890,
+            "resolution_time_seconds": 446,
+            "status": "closed",
+            "incident_id": "INC-01063",
+            "retry_count": 9,
+            "tags": [
+                "staging",
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 65,
+            "timestamp": "2026-07-03T16:04:04Z",
+            "service": "auth",
+            "severity": "CRITICAL",
+            "message": "Connection timeout",
+            "affected_users": 3790,
+            "resolution_time_seconds": 1559,
+            "status": "closed",
+            "incident_id": "INC-01064",
+            "retry_count": 3,
+            "tags": [
+                "production",
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 66,
+            "timestamp": "2026-07-03T17:05:05Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "Connection timeout",
+            "affected_users": 6586,
+            "resolution_time_seconds": 3071,
+            "status": "closed",
+            "incident_id": "INC-01065",
+            "retry_count": 9,
+            "tags": [
+                "auto-resolved",
+                "escalated",
+                "production"
+            ]
+        },
+        {
+            "id": 67,
+            "timestamp": "2026-07-03T18:06:06Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "Service unavailable",
+            "affected_users": 2794,
+            "resolution_time_seconds": 3132,
+            "status": "closed",
+            "incident_id": "INC-01066",
+            "retry_count": 8,
+            "tags": [
+                "auto-resolved",
+                "staging",
+                "production"
+            ]
+        },
+        {
+            "id": 68,
+            "timestamp": "2026-07-03T19:07:07Z",
+            "service": "db",
+            "severity": "WARNING",
+            "message": "High CPU usage",
+            "affected_users": 5722,
+            "resolution_time_seconds": 237,
+            "status": "pending",
+            "incident_id": "INC-01067",
+            "retry_count": 8,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 69,
+            "timestamp": "2026-07-03T20:08:08Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "High CPU usage",
+            "affected_users": 5154,
+            "resolution_time_seconds": 2103,
+            "status": "closed",
+            "incident_id": "INC-01068",
+            "retry_count": 9,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 70,
+            "timestamp": "2026-07-03T21:09:09Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "Authentication failed",
+            "affected_users": 4006,
+            "resolution_time_seconds": 1069,
+            "status": "pending",
+            "incident_id": "INC-01069",
+            "retry_count": 10,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 71,
+            "timestamp": "2026-07-03T22:10:10Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "Network latency high",
+            "affected_users": 4372,
+            "resolution_time_seconds": 394,
+            "status": "pending",
+            "incident_id": "INC-01070",
+            "retry_count": 10,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 72,
+            "timestamp": "2026-07-03T23:11:11Z",
+            "service": "queue",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 7707,
+            "resolution_time_seconds": 1505,
+            "status": "open",
+            "incident_id": "INC-01071",
+            "retry_count": 1,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 73,
+            "timestamp": "2026-07-03T00:12:12Z",
+            "service": "db",
+            "severity": "WARNING",
+            "message": "Connection timeout",
+            "affected_users": 4207,
+            "resolution_time_seconds": 1993,
+            "status": "closed",
+            "incident_id": "INC-01072",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "escalated"
+            ]
+        },
+        {
+            "id": 74,
+            "timestamp": "2026-07-03T01:13:13Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 4716,
+            "resolution_time_seconds": 622,
+            "status": "open",
+            "incident_id": "INC-01073",
+            "retry_count": 10,
+            "tags": [
+                "auto-resolved",
+                "staging",
+                "production"
+            ]
+        },
+        {
+            "id": 75,
+            "timestamp": "2026-07-03T02:14:14Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 1902,
+            "resolution_time_seconds": 1359,
+            "status": "open",
+            "incident_id": "INC-01074",
+            "retry_count": 5,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 76,
+            "timestamp": "2026-07-03T03:15:15Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 4013,
+            "resolution_time_seconds": 2314,
+            "status": "closed",
+            "incident_id": "INC-01075",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 77,
+            "timestamp": "2026-07-03T04:16:16Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 1800,
+            "resolution_time_seconds": 1711,
+            "status": "open",
+            "incident_id": "INC-01076",
+            "retry_count": 1,
+            "tags": [
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 78,
+            "timestamp": "2026-07-03T05:17:17Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 9994,
+            "resolution_time_seconds": 2683,
+            "status": "closed",
+            "incident_id": "INC-01077",
+            "retry_count": 9,
+            "tags": [
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 79,
+            "timestamp": "2026-07-03T06:18:18Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 8069,
+            "resolution_time_seconds": 317,
+            "status": "pending",
+            "incident_id": "INC-01078",
+            "retry_count": 3,
+            "tags": [
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 80,
+            "timestamp": "2026-07-03T07:19:19Z",
+            "service": "sms",
+            "severity": "CRITICAL",
+            "message": "Request rate exceeded",
+            "affected_users": 4233,
+            "resolution_time_seconds": 536,
+            "status": "pending",
+            "incident_id": "INC-01079",
+            "retry_count": 6,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 81,
+            "timestamp": "2026-07-03T08:20:20Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Authentication failed",
+            "affected_users": 5438,
+            "resolution_time_seconds": 3218,
+            "status": "open",
+            "incident_id": "INC-01080",
+            "retry_count": 4,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 82,
+            "timestamp": "2026-07-03T09:21:21Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 6089,
+            "resolution_time_seconds": 707,
+            "status": "closed",
+            "incident_id": "INC-01081",
+            "retry_count": 10,
+            "tags": [
+                "escalated",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 83,
+            "timestamp": "2026-07-03T10:22:22Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 5754,
+            "resolution_time_seconds": 979,
+            "status": "pending",
+            "incident_id": "INC-01082",
+            "retry_count": 1,
+            "tags": [
+                "critical",
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 84,
+            "timestamp": "2026-07-03T11:23:23Z",
+            "service": "storage",
+            "severity": "INFO",
+            "message": "Service unavailable",
+            "affected_users": 684,
+            "resolution_time_seconds": 945,
+            "status": "pending",
+            "incident_id": "INC-01083",
+            "retry_count": 7,
+            "tags": [
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 85,
+            "timestamp": "2026-07-03T12:24:24Z",
+            "service": "cdn",
+            "severity": "INFO",
+            "message": "Database sync failed",
+            "affected_users": 7846,
+            "resolution_time_seconds": 2579,
+            "status": "pending",
+            "incident_id": "INC-01084",
+            "retry_count": 7,
+            "tags": [
+                "production",
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 86,
+            "timestamp": "2026-07-03T13:25:25Z",
+            "service": "email",
+            "severity": "WARNING",
+            "message": "Database sync failed",
+            "affected_users": 7704,
+            "resolution_time_seconds": 2829,
+            "status": "pending",
+            "incident_id": "INC-01085",
+            "retry_count": 1,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 87,
+            "timestamp": "2026-07-03T14:26:26Z",
+            "service": "payment",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 3016,
+            "resolution_time_seconds": 2674,
+            "status": "pending",
+            "incident_id": "INC-01086",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 88,
+            "timestamp": "2026-07-03T15:27:27Z",
+            "service": "payment",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 6615,
+            "resolution_time_seconds": 1078,
+            "status": "closed",
+            "incident_id": "INC-01087",
+            "retry_count": 4,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 89,
+            "timestamp": "2026-07-03T16:28:28Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 2804,
+            "resolution_time_seconds": 2736,
+            "status": "pending",
+            "incident_id": "INC-01088",
+            "retry_count": 7,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 90,
+            "timestamp": "2026-07-03T17:29:29Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Service unavailable",
+            "affected_users": 9802,
+            "resolution_time_seconds": 501,
+            "status": "closed",
+            "incident_id": "INC-01089",
+            "retry_count": 8,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 91,
+            "timestamp": "2026-07-03T18:30:30Z",
+            "service": "db",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 2065,
+            "resolution_time_seconds": 626,
+            "status": "pending",
+            "incident_id": "INC-01090",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 92,
+            "timestamp": "2026-07-03T19:31:31Z",
+            "service": "auth",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 1155,
+            "resolution_time_seconds": 1196,
+            "status": "pending",
+            "incident_id": "INC-01091",
+            "retry_count": 2,
+            "tags": [
+                "staging",
+                "critical"
+            ]
+        },
+        {
+            "id": 93,
+            "timestamp": "2026-07-03T20:32:32Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Connection timeout",
+            "affected_users": 6805,
+            "resolution_time_seconds": 1035,
+            "status": "pending",
+            "incident_id": "INC-01092",
+            "retry_count": 9,
+            "tags": [
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 94,
+            "timestamp": "2026-07-03T21:33:33Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "High CPU usage",
+            "affected_users": 1603,
+            "resolution_time_seconds": 10,
+            "status": "closed",
+            "incident_id": "INC-01093",
+            "retry_count": 9,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 95,
+            "timestamp": "2026-07-03T22:34:34Z",
+            "service": "auth",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 364,
+            "resolution_time_seconds": 843,
+            "status": "closed",
+            "incident_id": "INC-01094",
+            "retry_count": 7,
+            "tags": [
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 96,
+            "timestamp": "2026-07-03T23:35:35Z",
+            "service": "monitoring",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 6649,
+            "resolution_time_seconds": 2408,
+            "status": "open",
+            "incident_id": "INC-01095",
+            "retry_count": 2,
+            "tags": [
+                "escalated",
+                "production"
+            ]
+        },
+        {
+            "id": 97,
+            "timestamp": "2026-07-03T00:36:36Z",
+            "service": "storage",
+            "severity": "ERROR",
+            "message": "Disk space low",
+            "affected_users": 7683,
+            "resolution_time_seconds": 2511,
+            "status": "closed",
+            "incident_id": "INC-01096",
+            "retry_count": 9,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 98,
+            "timestamp": "2026-07-03T01:37:37Z",
+            "service": "sms",
+            "severity": "INFO",
+            "message": "Service unavailable",
+            "affected_users": 9159,
+            "resolution_time_seconds": 3152,
+            "status": "pending",
+            "incident_id": "INC-01097",
+            "retry_count": 1,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 99,
+            "timestamp": "2026-07-03T02:38:38Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "Service unavailable",
+            "affected_users": 525,
+            "resolution_time_seconds": 925,
+            "status": "closed",
+            "incident_id": "INC-01098",
+            "retry_count": 9,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 100,
+            "timestamp": "2026-07-03T03:39:39Z",
+            "service": "storage",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 4401,
+            "resolution_time_seconds": 685,
+            "status": "open",
+            "incident_id": "INC-01099",
+            "retry_count": 5,
+            "tags": [
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 101,
+            "timestamp": "2026-07-03T04:40:40Z",
+            "service": "cdn",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 9582,
+            "resolution_time_seconds": 1221,
+            "status": "pending",
+            "incident_id": "INC-01100",
+            "retry_count": 8,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 102,
+            "timestamp": "2026-07-03T05:41:41Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "Network latency high",
+            "affected_users": 9875,
+            "resolution_time_seconds": 1439,
+            "status": "open",
+            "incident_id": "INC-01101",
+            "retry_count": 2,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 103,
+            "timestamp": "2026-07-03T06:42:42Z",
+            "service": "sms",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 1912,
+            "resolution_time_seconds": 867,
+            "status": "pending",
+            "incident_id": "INC-01102",
+            "retry_count": 10,
+            "tags": [
+                "escalated",
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 104,
+            "timestamp": "2026-07-03T07:43:43Z",
+            "service": "db",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 9080,
+            "resolution_time_seconds": 3396,
+            "status": "open",
+            "incident_id": "INC-01103",
+            "retry_count": 6,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 105,
+            "timestamp": "2026-07-03T08:44:44Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "Authentication failed",
+            "affected_users": 1668,
+            "resolution_time_seconds": 81,
+            "status": "open",
+            "incident_id": "INC-01104",
+            "retry_count": 2,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 106,
+            "timestamp": "2026-07-03T09:45:45Z",
+            "service": "payment",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 2053,
+            "resolution_time_seconds": 1971,
+            "status": "closed",
+            "incident_id": "INC-01105",
+            "retry_count": 7,
+            "tags": [
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 107,
+            "timestamp": "2026-07-03T10:46:46Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "Request rate exceeded",
+            "affected_users": 1257,
+            "resolution_time_seconds": 46,
+            "status": "pending",
+            "incident_id": "INC-01106",
+            "retry_count": 1,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 108,
+            "timestamp": "2026-07-03T11:47:47Z",
+            "service": "api",
+            "severity": "WARNING",
+            "message": "Database sync failed",
+            "affected_users": 1932,
+            "resolution_time_seconds": 1226,
+            "status": "closed",
+            "incident_id": "INC-01107",
+            "retry_count": 5,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 109,
+            "timestamp": "2026-07-03T12:48:48Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Configuration error",
+            "affected_users": 3570,
+            "resolution_time_seconds": 2909,
+            "status": "open",
+            "incident_id": "INC-01108",
+            "retry_count": 6,
+            "tags": [
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 110,
+            "timestamp": "2026-07-03T13:49:49Z",
+            "service": "queue",
+            "severity": "CRITICAL",
+            "message": "Authentication failed",
+            "affected_users": 5282,
+            "resolution_time_seconds": 2912,
+            "status": "open",
+            "incident_id": "INC-01109",
+            "retry_count": 4,
+            "tags": [
+                "production",
+                "staging",
+                "critical"
+            ]
+        },
+        {
+            "id": 111,
+            "timestamp": "2026-07-03T14:50:50Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 6929,
+            "resolution_time_seconds": 1568,
+            "status": "open",
+            "incident_id": "INC-01110",
+            "retry_count": 2,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 112,
+            "timestamp": "2026-07-03T15:51:51Z",
+            "service": "queue",
+            "severity": "CRITICAL",
+            "message": "Request rate exceeded",
+            "affected_users": 5387,
+            "resolution_time_seconds": 1834,
+            "status": "closed",
+            "incident_id": "INC-01111",
+            "retry_count": 7,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 113,
+            "timestamp": "2026-07-03T16:52:52Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 2019,
+            "resolution_time_seconds": 2921,
+            "status": "closed",
+            "incident_id": "INC-01112",
+            "retry_count": 6,
+            "tags": [
+                "staging",
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 114,
+            "timestamp": "2026-07-03T17:53:53Z",
+            "service": "cache",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 4606,
+            "resolution_time_seconds": 3412,
+            "status": "open",
+            "incident_id": "INC-01113",
+            "retry_count": 1,
+            "tags": [
+                "staging",
+                "critical"
+            ]
+        },
+        {
+            "id": 115,
+            "timestamp": "2026-07-03T18:54:54Z",
+            "service": "payment",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 7059,
+            "resolution_time_seconds": 973,
+            "status": "open",
+            "incident_id": "INC-01114",
+            "retry_count": 3,
+            "tags": [
+                "production",
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 116,
+            "timestamp": "2026-07-03T19:55:55Z",
+            "service": "web",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 7188,
+            "resolution_time_seconds": 2031,
+            "status": "open",
+            "incident_id": "INC-01115",
+            "retry_count": 3,
+            "tags": [
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 117,
+            "timestamp": "2026-07-03T20:56:56Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 9642,
+            "resolution_time_seconds": 1321,
+            "status": "pending",
+            "incident_id": "INC-01116",
+            "retry_count": 10,
+            "tags": [
+                "auto-resolved",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 118,
+            "timestamp": "2026-07-03T21:57:57Z",
+            "service": "db",
+            "severity": "WARNING",
+            "message": "Request rate exceeded",
+            "affected_users": 7489,
+            "resolution_time_seconds": 370,
+            "status": "closed",
+            "incident_id": "INC-01117",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 119,
+            "timestamp": "2026-07-03T22:58:58Z",
+            "service": "queue",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 8758,
+            "resolution_time_seconds": 2575,
+            "status": "closed",
+            "incident_id": "INC-01118",
+            "retry_count": 8,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "escalated"
+            ]
+        },
+        {
+            "id": 120,
+            "timestamp": "2026-07-03T23:59:59Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 4264,
+            "resolution_time_seconds": 335,
+            "status": "open",
+            "incident_id": "INC-01119",
+            "retry_count": 9,
+            "tags": [
+                "staging",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 121,
+            "timestamp": "2026-07-03T00:00:00Z",
+            "service": "sms",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 4968,
+            "resolution_time_seconds": 2738,
+            "status": "closed",
+            "incident_id": "INC-01120",
+            "retry_count": 6,
+            "tags": [
+                "escalated",
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 122,
+            "timestamp": "2026-07-03T01:01:01Z",
+            "service": "auth",
+            "severity": "INFO",
+            "message": "High CPU usage",
+            "affected_users": 7200,
+            "resolution_time_seconds": 2713,
+            "status": "open",
+            "incident_id": "INC-01121",
+            "retry_count": 5,
+            "tags": [
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 123,
+            "timestamp": "2026-07-03T02:02:02Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "Configuration error",
+            "affected_users": 8823,
+            "resolution_time_seconds": 1988,
+            "status": "open",
+            "incident_id": "INC-01122",
+            "retry_count": 4,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 124,
+            "timestamp": "2026-07-03T03:03:03Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Disk space low",
+            "affected_users": 8384,
+            "resolution_time_seconds": 1763,
+            "status": "pending",
+            "incident_id": "INC-01123",
+            "retry_count": 6,
+            "tags": [
+                "critical",
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 125,
+            "timestamp": "2026-07-03T04:04:04Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Connection timeout",
+            "affected_users": 7661,
+            "resolution_time_seconds": 1619,
+            "status": "pending",
+            "incident_id": "INC-01124",
+            "retry_count": 4,
+            "tags": [
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 126,
+            "timestamp": "2026-07-03T05:05:05Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Authentication failed",
+            "affected_users": 2130,
+            "resolution_time_seconds": 1830,
+            "status": "closed",
+            "incident_id": "INC-01125",
+            "retry_count": 9,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 127,
+            "timestamp": "2026-07-03T06:06:06Z",
+            "service": "storage",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 3264,
+            "resolution_time_seconds": 2743,
+            "status": "pending",
+            "incident_id": "INC-01126",
+            "retry_count": 1,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 128,
+            "timestamp": "2026-07-03T07:07:07Z",
+            "service": "cdn",
+            "severity": "WARNING",
+            "message": "Configuration error",
+            "affected_users": 6096,
+            "resolution_time_seconds": 1020,
+            "status": "pending",
+            "incident_id": "INC-01127",
+            "retry_count": 1,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 129,
+            "timestamp": "2026-07-03T08:08:08Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Service unavailable",
+            "affected_users": 6092,
+            "resolution_time_seconds": 3413,
+            "status": "pending",
+            "incident_id": "INC-01128",
+            "retry_count": 9,
+            "tags": [
+                "staging",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 130,
+            "timestamp": "2026-07-03T09:09:09Z",
+            "service": "web",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 3341,
+            "resolution_time_seconds": 489,
+            "status": "pending",
+            "incident_id": "INC-01129",
+            "retry_count": 6,
+            "tags": [
+                "staging",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 131,
+            "timestamp": "2026-07-03T10:10:10Z",
+            "service": "sms",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 6694,
+            "resolution_time_seconds": 743,
+            "status": "closed",
+            "incident_id": "INC-01130",
+            "retry_count": 10,
+            "tags": [
+                "staging",
+                "production"
+            ]
+        },
+        {
+            "id": 132,
+            "timestamp": "2026-07-03T11:11:11Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 4409,
+            "resolution_time_seconds": 1034,
+            "status": "closed",
+            "incident_id": "INC-01131",
+            "retry_count": 2,
+            "tags": [
+                "staging",
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 133,
+            "timestamp": "2026-07-03T12:12:12Z",
+            "service": "email",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 3429,
+            "resolution_time_seconds": 1679,
+            "status": "open",
+            "incident_id": "INC-01132",
+            "retry_count": 4,
+            "tags": [
+                "escalated",
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 134,
+            "timestamp": "2026-07-03T13:13:13Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "High CPU usage",
+            "affected_users": 1364,
+            "resolution_time_seconds": 355,
+            "status": "pending",
+            "incident_id": "INC-01133",
+            "retry_count": 2,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 135,
+            "timestamp": "2026-07-03T14:14:14Z",
+            "service": "cdn",
+            "severity": "CRITICAL",
+            "message": "Service unavailable",
+            "affected_users": 32,
+            "resolution_time_seconds": 1318,
+            "status": "open",
+            "incident_id": "INC-01134",
+            "retry_count": 3,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 136,
+            "timestamp": "2026-07-03T15:15:15Z",
+            "service": "cache",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 5514,
+            "resolution_time_seconds": 240,
+            "status": "open",
+            "incident_id": "INC-01135",
+            "retry_count": 9,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 137,
+            "timestamp": "2026-07-03T16:16:16Z",
+            "service": "email",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 2244,
+            "resolution_time_seconds": 1408,
+            "status": "open",
+            "incident_id": "INC-01136",
+            "retry_count": 2,
+            "tags": [
+                "auto-resolved",
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 138,
+            "timestamp": "2026-07-03T17:17:17Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 3024,
+            "resolution_time_seconds": 137,
+            "status": "open",
+            "incident_id": "INC-01137",
+            "retry_count": 8,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 139,
+            "timestamp": "2026-07-03T18:18:18Z",
+            "service": "payment",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 6231,
+            "resolution_time_seconds": 567,
+            "status": "closed",
+            "incident_id": "INC-01138",
+            "retry_count": 5,
+            "tags": [
+                "staging",
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 140,
+            "timestamp": "2026-07-03T19:19:19Z",
+            "service": "monitoring",
+            "severity": "WARNING",
+            "message": "Request rate exceeded",
+            "affected_users": 2131,
+            "resolution_time_seconds": 59,
+            "status": "pending",
+            "incident_id": "INC-01139",
+            "retry_count": 9,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 141,
+            "timestamp": "2026-07-03T20:20:20Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 7756,
+            "resolution_time_seconds": 974,
+            "status": "open",
+            "incident_id": "INC-01140",
+            "retry_count": 7,
+            "tags": [
+                "production",
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 142,
+            "timestamp": "2026-07-03T21:21:21Z",
+            "service": "payment",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 5489,
+            "resolution_time_seconds": 307,
+            "status": "open",
+            "incident_id": "INC-01141",
+            "retry_count": 5,
+            "tags": [
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 143,
+            "timestamp": "2026-07-03T22:22:22Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Authentication failed",
+            "affected_users": 8103,
+            "resolution_time_seconds": 657,
+            "status": "open",
+            "incident_id": "INC-01142",
+            "retry_count": 9,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 144,
+            "timestamp": "2026-07-03T23:23:23Z",
+            "service": "db",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 4629,
+            "resolution_time_seconds": 308,
+            "status": "open",
+            "incident_id": "INC-01143",
+            "retry_count": 1,
+            "tags": [
+                "staging",
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 145,
+            "timestamp": "2026-07-03T00:24:24Z",
+            "service": "payment",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 2686,
+            "resolution_time_seconds": 1953,
+            "status": "closed",
+            "incident_id": "INC-01144",
+            "retry_count": 3,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 146,
+            "timestamp": "2026-07-03T01:25:25Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 2192,
+            "resolution_time_seconds": 218,
+            "status": "closed",
+            "incident_id": "INC-01145",
+            "retry_count": 1,
+            "tags": [
+                "production",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 147,
+            "timestamp": "2026-07-03T02:26:26Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Authentication failed",
+            "affected_users": 6477,
+            "resolution_time_seconds": 3270,
+            "status": "pending",
+            "incident_id": "INC-01146",
+            "retry_count": 0,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 148,
+            "timestamp": "2026-07-03T03:27:27Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 9999,
+            "resolution_time_seconds": 1659,
+            "status": "closed",
+            "incident_id": "INC-01147",
+            "retry_count": 1,
+            "tags": [
+                "critical",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 149,
+            "timestamp": "2026-07-03T04:28:28Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 3987,
+            "resolution_time_seconds": 56,
+            "status": "open",
+            "incident_id": "INC-01148",
+            "retry_count": 7,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 150,
+            "timestamp": "2026-07-03T05:29:29Z",
+            "service": "db",
+            "severity": "CRITICAL",
+            "message": "Request rate exceeded",
+            "affected_users": 2764,
+            "resolution_time_seconds": 1033,
+            "status": "closed",
+            "incident_id": "INC-01149",
+            "retry_count": 2,
+            "tags": [
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 151,
+            "timestamp": "2026-07-03T06:30:30Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 6776,
+            "resolution_time_seconds": 661,
+            "status": "pending",
+            "incident_id": "INC-01150",
+            "retry_count": 1,
+            "tags": [
+                "production",
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 152,
+            "timestamp": "2026-07-03T07:31:31Z",
+            "service": "email",
+            "severity": "WARNING",
+            "message": "High CPU usage",
+            "affected_users": 8087,
+            "resolution_time_seconds": 707,
+            "status": "pending",
+            "incident_id": "INC-01151",
+            "retry_count": 0,
+            "tags": [
+                "staging",
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 153,
+            "timestamp": "2026-07-03T08:32:32Z",
+            "service": "storage",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 4771,
+            "resolution_time_seconds": 2283,
+            "status": "pending",
+            "incident_id": "INC-01152",
+            "retry_count": 4,
+            "tags": [
+                "staging",
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 154,
+            "timestamp": "2026-07-03T09:33:33Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 6002,
+            "resolution_time_seconds": 1149,
+            "status": "pending",
+            "incident_id": "INC-01153",
+            "retry_count": 6,
+            "tags": [
+                "staging",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 155,
+            "timestamp": "2026-07-03T10:34:34Z",
+            "service": "auth",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 1455,
+            "resolution_time_seconds": 452,
+            "status": "closed",
+            "incident_id": "INC-01154",
+            "retry_count": 10,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 156,
+            "timestamp": "2026-07-03T11:35:35Z",
+            "service": "cdn",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 1573,
+            "resolution_time_seconds": 682,
+            "status": "pending",
+            "incident_id": "INC-01155",
+            "retry_count": 7,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 157,
+            "timestamp": "2026-07-03T12:36:36Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 9645,
+            "resolution_time_seconds": 2503,
+            "status": "pending",
+            "incident_id": "INC-01156",
+            "retry_count": 8,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 158,
+            "timestamp": "2026-07-03T13:37:37Z",
+            "service": "monitoring",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 8179,
+            "resolution_time_seconds": 3037,
+            "status": "open",
+            "incident_id": "INC-01157",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 159,
+            "timestamp": "2026-07-03T14:38:38Z",
+            "service": "sms",
+            "severity": "WARNING",
+            "message": "Configuration error",
+            "affected_users": 7931,
+            "resolution_time_seconds": 1849,
+            "status": "closed",
+            "incident_id": "INC-01158",
+            "retry_count": 6,
+            "tags": [
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 160,
+            "timestamp": "2026-07-03T15:39:39Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "High CPU usage",
+            "affected_users": 938,
+            "resolution_time_seconds": 3261,
+            "status": "open",
+            "incident_id": "INC-01159",
+            "retry_count": 8,
+            "tags": [
+                "auto-resolved",
+                "escalated"
+            ]
+        },
+        {
+            "id": 161,
+            "timestamp": "2026-07-03T16:40:40Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 2188,
+            "resolution_time_seconds": 2463,
+            "status": "closed",
+            "incident_id": "INC-01160",
+            "retry_count": 10,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 162,
+            "timestamp": "2026-07-03T17:41:41Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Authentication failed",
+            "affected_users": 7209,
+            "resolution_time_seconds": 568,
+            "status": "pending",
+            "incident_id": "INC-01161",
+            "retry_count": 3,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 163,
+            "timestamp": "2026-07-03T18:42:42Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 9939,
+            "resolution_time_seconds": 396,
+            "status": "pending",
+            "incident_id": "INC-01162",
+            "retry_count": 8,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 164,
+            "timestamp": "2026-07-03T19:43:43Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "High CPU usage",
+            "affected_users": 193,
+            "resolution_time_seconds": 2449,
+            "status": "open",
+            "incident_id": "INC-01163",
+            "retry_count": 3,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 165,
+            "timestamp": "2026-07-03T20:44:44Z",
+            "service": "db",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 8632,
+            "resolution_time_seconds": 2532,
+            "status": "closed",
+            "incident_id": "INC-01164",
+            "retry_count": 5,
+            "tags": [
+                "critical",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 166,
+            "timestamp": "2026-07-03T21:45:45Z",
+            "service": "cache",
+            "severity": "ERROR",
+            "message": "Network latency high",
+            "affected_users": 5703,
+            "resolution_time_seconds": 2859,
+            "status": "pending",
+            "incident_id": "INC-01165",
+            "retry_count": 1,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 167,
+            "timestamp": "2026-07-03T22:46:46Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "Disk space low",
+            "affected_users": 9160,
+            "resolution_time_seconds": 2321,
+            "status": "closed",
+            "incident_id": "INC-01166",
+            "retry_count": 9,
+            "tags": [
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 168,
+            "timestamp": "2026-07-03T23:47:47Z",
+            "service": "sms",
+            "severity": "WARNING",
+            "message": "Service unavailable",
+            "affected_users": 1365,
+            "resolution_time_seconds": 159,
+            "status": "pending",
+            "incident_id": "INC-01167",
+            "retry_count": 1,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 169,
+            "timestamp": "2026-07-03T00:48:48Z",
+            "service": "cdn",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 410,
+            "resolution_time_seconds": 2465,
+            "status": "pending",
+            "incident_id": "INC-01168",
+            "retry_count": 9,
+            "tags": [
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 170,
+            "timestamp": "2026-07-03T01:49:49Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 6977,
+            "resolution_time_seconds": 1066,
+            "status": "open",
+            "incident_id": "INC-01169",
+            "retry_count": 8,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 171,
+            "timestamp": "2026-07-03T02:50:50Z",
+            "service": "email",
+            "severity": "CRITICAL",
+            "message": "Authentication failed",
+            "affected_users": 127,
+            "resolution_time_seconds": 370,
+            "status": "open",
+            "incident_id": "INC-01170",
+            "retry_count": 7,
+            "tags": [
+                "staging",
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 172,
+            "timestamp": "2026-07-03T03:51:51Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Network latency high",
+            "affected_users": 3922,
+            "resolution_time_seconds": 294,
+            "status": "closed",
+            "incident_id": "INC-01171",
+            "retry_count": 9,
+            "tags": [
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 173,
+            "timestamp": "2026-07-03T04:52:52Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 2115,
+            "resolution_time_seconds": 3142,
+            "status": "pending",
+            "incident_id": "INC-01172",
+            "retry_count": 4,
+            "tags": [
+                "critical",
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 174,
+            "timestamp": "2026-07-03T05:53:53Z",
+            "service": "cdn",
+            "severity": "ERROR",
+            "message": "Service unavailable",
+            "affected_users": 7579,
+            "resolution_time_seconds": 685,
+            "status": "closed",
+            "incident_id": "INC-01173",
+            "retry_count": 7,
+            "tags": [
+                "escalated",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 175,
+            "timestamp": "2026-07-03T06:54:54Z",
+            "service": "email",
+            "severity": "WARNING",
+            "message": "Disk space low",
+            "affected_users": 5545,
+            "resolution_time_seconds": 2710,
+            "status": "open",
+            "incident_id": "INC-01174",
+            "retry_count": 10,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 176,
+            "timestamp": "2026-07-03T07:55:55Z",
+            "service": "web",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 7636,
+            "resolution_time_seconds": 690,
+            "status": "open",
+            "incident_id": "INC-01175",
+            "retry_count": 5,
+            "tags": [
+                "staging",
+                "escalated",
+                "production"
+            ]
+        },
+        {
+            "id": 177,
+            "timestamp": "2026-07-03T08:56:56Z",
+            "service": "cdn",
+            "severity": "WARNING",
+            "message": "Disk space low",
+            "affected_users": 9514,
+            "resolution_time_seconds": 2047,
+            "status": "closed",
+            "incident_id": "INC-01176",
+            "retry_count": 8,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 178,
+            "timestamp": "2026-07-03T09:57:57Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "Database sync failed",
+            "affected_users": 7669,
+            "resolution_time_seconds": 448,
+            "status": "pending",
+            "incident_id": "INC-01177",
+            "retry_count": 1,
+            "tags": [
+                "auto-resolved",
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 179,
+            "timestamp": "2026-07-03T10:58:58Z",
+            "service": "db",
+            "severity": "CRITICAL",
+            "message": "Memory leak detected",
+            "affected_users": 3469,
+            "resolution_time_seconds": 1507,
+            "status": "closed",
+            "incident_id": "INC-01178",
+            "retry_count": 0,
+            "tags": [
+                "critical",
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 180,
+            "timestamp": "2026-07-03T11:59:59Z",
+            "service": "web",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 3640,
+            "resolution_time_seconds": 2430,
+            "status": "open",
+            "incident_id": "INC-01179",
+            "retry_count": 0,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 181,
+            "timestamp": "2026-07-03T12:00:00Z",
+            "service": "queue",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 2124,
+            "resolution_time_seconds": 689,
+            "status": "closed",
+            "incident_id": "INC-01180",
+            "retry_count": 9,
+            "tags": [
+                "staging",
+                "production"
+            ]
+        },
+        {
+            "id": 182,
+            "timestamp": "2026-07-03T13:01:01Z",
+            "service": "api",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 2747,
+            "resolution_time_seconds": 2069,
+            "status": "closed",
+            "incident_id": "INC-01181",
+            "retry_count": 2,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 183,
+            "timestamp": "2026-07-03T14:02:02Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Disk space low",
+            "affected_users": 4170,
+            "resolution_time_seconds": 160,
+            "status": "pending",
+            "incident_id": "INC-01182",
+            "retry_count": 10,
+            "tags": [
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 184,
+            "timestamp": "2026-07-03T15:03:03Z",
+            "service": "cdn",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 9518,
+            "resolution_time_seconds": 2854,
+            "status": "open",
+            "incident_id": "INC-01183",
+            "retry_count": 1,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 185,
+            "timestamp": "2026-07-03T16:04:04Z",
+            "service": "db",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 6909,
+            "resolution_time_seconds": 2339,
+            "status": "pending",
+            "incident_id": "INC-01184",
+            "retry_count": 7,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 186,
+            "timestamp": "2026-07-03T17:05:05Z",
+            "service": "monitoring",
+            "severity": "WARNING",
+            "message": "Service unavailable",
+            "affected_users": 7793,
+            "resolution_time_seconds": 3516,
+            "status": "pending",
+            "incident_id": "INC-01185",
+            "retry_count": 10,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 187,
+            "timestamp": "2026-07-03T18:06:06Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Service unavailable",
+            "affected_users": 774,
+            "resolution_time_seconds": 556,
+            "status": "open",
+            "incident_id": "INC-01186",
+            "retry_count": 1,
+            "tags": [
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 188,
+            "timestamp": "2026-07-03T19:07:07Z",
+            "service": "cdn",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 8363,
+            "resolution_time_seconds": 3138,
+            "status": "closed",
+            "incident_id": "INC-01187",
+            "retry_count": 4,
+            "tags": [
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 189,
+            "timestamp": "2026-07-03T20:08:08Z",
+            "service": "email",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 5365,
+            "resolution_time_seconds": 327,
+            "status": "open",
+            "incident_id": "INC-01188",
+            "retry_count": 5,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 190,
+            "timestamp": "2026-07-03T21:09:09Z",
+            "service": "storage",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 8534,
+            "resolution_time_seconds": 1895,
+            "status": "open",
+            "incident_id": "INC-01189",
+            "retry_count": 4,
+            "tags": [
+                "auto-resolved",
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 191,
+            "timestamp": "2026-07-03T22:10:10Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 5661,
+            "resolution_time_seconds": 1868,
+            "status": "closed",
+            "incident_id": "INC-01190",
+            "retry_count": 4,
+            "tags": [
+                "auto-resolved",
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 192,
+            "timestamp": "2026-07-03T23:11:11Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Request rate exceeded",
+            "affected_users": 6512,
+            "resolution_time_seconds": 2163,
+            "status": "pending",
+            "incident_id": "INC-01191",
+            "retry_count": 0,
+            "tags": [
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 193,
+            "timestamp": "2026-07-03T00:12:12Z",
+            "service": "api",
+            "severity": "WARNING",
+            "message": "Authentication failed",
+            "affected_users": 5984,
+            "resolution_time_seconds": 2431,
+            "status": "closed",
+            "incident_id": "INC-01192",
+            "retry_count": 1,
+            "tags": [
+                "escalated",
+                "critical"
+            ]
+        },
+        {
+            "id": 194,
+            "timestamp": "2026-07-03T01:13:13Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "High CPU usage",
+            "affected_users": 4039,
+            "resolution_time_seconds": 428,
+            "status": "open",
+            "incident_id": "INC-01193",
+            "retry_count": 2,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 195,
+            "timestamp": "2026-07-03T02:14:14Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Disk space low",
+            "affected_users": 3179,
+            "resolution_time_seconds": 2252,
+            "status": "pending",
+            "incident_id": "INC-01194",
+            "retry_count": 6,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 196,
+            "timestamp": "2026-07-03T03:15:15Z",
+            "service": "monitoring",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 6044,
+            "resolution_time_seconds": 131,
+            "status": "pending",
+            "incident_id": "INC-01195",
+            "retry_count": 6,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 197,
+            "timestamp": "2026-07-03T04:16:16Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Connection timeout",
+            "affected_users": 9746,
+            "resolution_time_seconds": 885,
+            "status": "closed",
+            "incident_id": "INC-01196",
+            "retry_count": 10,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 198,
+            "timestamp": "2026-07-03T05:17:17Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "High CPU usage",
+            "affected_users": 5271,
+            "resolution_time_seconds": 2799,
+            "status": "open",
+            "incident_id": "INC-01197",
+            "retry_count": 10,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 199,
+            "timestamp": "2026-07-03T06:18:18Z",
+            "service": "payment",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 6229,
+            "resolution_time_seconds": 476,
+            "status": "pending",
+            "incident_id": "INC-01198",
+            "retry_count": 8,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 200,
+            "timestamp": "2026-07-03T07:19:19Z",
+            "service": "auth",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 3997,
+            "resolution_time_seconds": 488,
+            "status": "closed",
+            "incident_id": "INC-01199",
+            "retry_count": 2,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 201,
+            "timestamp": "2026-07-03T08:20:20Z",
+            "service": "storage",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 4599,
+            "resolution_time_seconds": 1986,
+            "status": "pending",
+            "incident_id": "INC-01200",
+            "retry_count": 0,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "escalated"
+            ]
+        },
+        {
+            "id": 202,
+            "timestamp": "2026-07-03T09:21:21Z",
+            "service": "sms",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 301,
+            "resolution_time_seconds": 2294,
+            "status": "pending",
+            "incident_id": "INC-01201",
+            "retry_count": 9,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 203,
+            "timestamp": "2026-07-03T10:22:22Z",
+            "service": "auth",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 2516,
+            "resolution_time_seconds": 605,
+            "status": "closed",
+            "incident_id": "INC-01202",
+            "retry_count": 9,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 204,
+            "timestamp": "2026-07-03T11:23:23Z",
+            "service": "web",
+            "severity": "INFO",
+            "message": "Network latency high",
+            "affected_users": 3087,
+            "resolution_time_seconds": 3131,
+            "status": "open",
+            "incident_id": "INC-01203",
+            "retry_count": 7,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 205,
+            "timestamp": "2026-07-03T12:24:24Z",
+            "service": "sms",
+            "severity": "WARNING",
+            "message": "Database sync failed",
+            "affected_users": 8312,
+            "resolution_time_seconds": 2079,
+            "status": "closed",
+            "incident_id": "INC-01204",
+            "retry_count": 9,
+            "tags": [
+                "staging",
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 206,
+            "timestamp": "2026-07-03T13:25:25Z",
+            "service": "cdn",
+            "severity": "WARNING",
+            "message": "Disk space low",
+            "affected_users": 2971,
+            "resolution_time_seconds": 1834,
+            "status": "closed",
+            "incident_id": "INC-01205",
+            "retry_count": 1,
+            "tags": [
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 207,
+            "timestamp": "2026-07-03T14:26:26Z",
+            "service": "web",
+            "severity": "ERROR",
+            "message": "Authentication failed",
+            "affected_users": 9338,
+            "resolution_time_seconds": 2562,
+            "status": "pending",
+            "incident_id": "INC-01206",
+            "retry_count": 5,
+            "tags": [
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 208,
+            "timestamp": "2026-07-03T15:27:27Z",
+            "service": "email",
+            "severity": "INFO",
+            "message": "Network latency high",
+            "affected_users": 4273,
+            "resolution_time_seconds": 442,
+            "status": "pending",
+            "incident_id": "INC-01207",
+            "retry_count": 8,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 209,
+            "timestamp": "2026-07-03T16:28:28Z",
+            "service": "api",
+            "severity": "WARNING",
+            "message": "Network latency high",
+            "affected_users": 8505,
+            "resolution_time_seconds": 2971,
+            "status": "closed",
+            "incident_id": "INC-01208",
+            "retry_count": 7,
+            "tags": [
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 210,
+            "timestamp": "2026-07-03T17:29:29Z",
+            "service": "db",
+            "severity": "WARNING",
+            "message": "Database sync failed",
+            "affected_users": 5840,
+            "resolution_time_seconds": 3213,
+            "status": "pending",
+            "incident_id": "INC-01209",
+            "retry_count": 7,
+            "tags": [
+                "staging",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 211,
+            "timestamp": "2026-07-03T18:30:30Z",
+            "service": "api",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 7579,
+            "resolution_time_seconds": 1952,
+            "status": "closed",
+            "incident_id": "INC-01210",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 212,
+            "timestamp": "2026-07-03T19:31:31Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Network latency high",
+            "affected_users": 2631,
+            "resolution_time_seconds": 1720,
+            "status": "closed",
+            "incident_id": "INC-01211",
+            "retry_count": 2,
+            "tags": [
+                "production",
+                "staging",
+                "escalated"
+            ]
+        },
+        {
+            "id": 213,
+            "timestamp": "2026-07-03T20:32:32Z",
+            "service": "auth",
+            "severity": "WARNING",
+            "message": "Configuration error",
+            "affected_users": 6447,
+            "resolution_time_seconds": 546,
+            "status": "pending",
+            "incident_id": "INC-01212",
+            "retry_count": 3,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 214,
+            "timestamp": "2026-07-03T21:33:33Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Memory leak detected",
+            "affected_users": 3109,
+            "resolution_time_seconds": 981,
+            "status": "open",
+            "incident_id": "INC-01213",
+            "retry_count": 7,
+            "tags": [
+                "auto-resolved",
+                "critical",
+                "escalated"
+            ]
+        },
+        {
+            "id": 215,
+            "timestamp": "2026-07-03T22:34:34Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Disk space low",
+            "affected_users": 3651,
+            "resolution_time_seconds": 3242,
+            "status": "pending",
+            "incident_id": "INC-01214",
+            "retry_count": 9,
+            "tags": [
+                "escalated",
+                "staging",
+                "critical"
+            ]
+        },
+        {
+            "id": 216,
+            "timestamp": "2026-07-03T23:35:35Z",
+            "service": "db",
+            "severity": "ERROR",
+            "message": "Authentication failed",
+            "affected_users": 662,
+            "resolution_time_seconds": 2910,
+            "status": "open",
+            "incident_id": "INC-01215",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 217,
+            "timestamp": "2026-07-03T00:36:36Z",
+            "service": "monitoring",
+            "severity": "INFO",
+            "message": "Disk space low",
+            "affected_users": 3024,
+            "resolution_time_seconds": 1504,
+            "status": "closed",
+            "incident_id": "INC-01216",
+            "retry_count": 0,
+            "tags": [
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 218,
+            "timestamp": "2026-07-03T01:37:37Z",
+            "service": "db",
+            "severity": "INFO",
+            "message": "Database sync failed",
+            "affected_users": 4170,
+            "resolution_time_seconds": 328,
+            "status": "open",
+            "incident_id": "INC-01217",
+            "retry_count": 1,
+            "tags": [
+                "staging",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 219,
+            "timestamp": "2026-07-03T02:38:38Z",
+            "service": "monitoring",
+            "severity": "WARNING",
+            "message": "Service unavailable",
+            "affected_users": 2805,
+            "resolution_time_seconds": 3349,
+            "status": "closed",
+            "incident_id": "INC-01218",
+            "retry_count": 4,
+            "tags": [
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 220,
+            "timestamp": "2026-07-03T03:39:39Z",
+            "service": "cdn",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 4750,
+            "resolution_time_seconds": 126,
+            "status": "closed",
+            "incident_id": "INC-01219",
+            "retry_count": 9,
+            "tags": [
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 221,
+            "timestamp": "2026-07-03T04:40:40Z",
+            "service": "auth",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 5265,
+            "resolution_time_seconds": 2599,
+            "status": "open",
+            "incident_id": "INC-01220",
+            "retry_count": 9,
+            "tags": [
+                "escalated",
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 222,
+            "timestamp": "2026-07-03T05:41:41Z",
+            "service": "storage",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 1506,
+            "resolution_time_seconds": 733,
+            "status": "pending",
+            "incident_id": "INC-01221",
+            "retry_count": 5,
+            "tags": [
+                "staging"
+            ]
+        },
+        {
+            "id": 223,
+            "timestamp": "2026-07-03T06:42:42Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 9890,
+            "resolution_time_seconds": 3371,
+            "status": "closed",
+            "incident_id": "INC-01222",
+            "retry_count": 7,
+            "tags": [
+                "critical",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 224,
+            "timestamp": "2026-07-03T07:43:43Z",
+            "service": "queue",
+            "severity": "WARNING",
+            "message": "Request rate exceeded",
+            "affected_users": 9302,
+            "resolution_time_seconds": 961,
+            "status": "open",
+            "incident_id": "INC-01223",
+            "retry_count": 9,
+            "tags": [
+                "staging",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 225,
+            "timestamp": "2026-07-03T08:44:44Z",
+            "service": "cdn",
+            "severity": "WARNING",
+            "message": "Request rate exceeded",
+            "affected_users": 8307,
+            "resolution_time_seconds": 3440,
+            "status": "open",
+            "incident_id": "INC-01224",
+            "retry_count": 7,
+            "tags": [
+                "production",
+                "staging"
+            ]
+        },
+        {
+            "id": 226,
+            "timestamp": "2026-07-03T09:45:45Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Configuration error",
+            "affected_users": 2173,
+            "resolution_time_seconds": 2224,
+            "status": "open",
+            "incident_id": "INC-01225",
+            "retry_count": 0,
+            "tags": [
+                "production"
+            ]
+        },
+        {
+            "id": 227,
+            "timestamp": "2026-07-03T10:46:46Z",
+            "service": "cache",
+            "severity": "INFO",
+            "message": "High CPU usage",
+            "affected_users": 3414,
+            "resolution_time_seconds": 2365,
+            "status": "pending",
+            "incident_id": "INC-01226",
+            "retry_count": 1,
+            "tags": [
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 228,
+            "timestamp": "2026-07-03T11:47:47Z",
+            "service": "auth",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 5406,
+            "resolution_time_seconds": 465,
+            "status": "closed",
+            "incident_id": "INC-01227",
+            "retry_count": 6,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 229,
+            "timestamp": "2026-07-03T12:48:48Z",
+            "service": "auth",
+            "severity": "WARNING",
+            "message": "Authentication failed",
+            "affected_users": 2333,
+            "resolution_time_seconds": 2306,
+            "status": "closed",
+            "incident_id": "INC-01228",
+            "retry_count": 10,
+            "tags": [
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 230,
+            "timestamp": "2026-07-03T13:49:49Z",
+            "service": "cdn",
+            "severity": "ERROR",
+            "message": "Request rate exceeded",
+            "affected_users": 1422,
+            "resolution_time_seconds": 1909,
+            "status": "closed",
+            "incident_id": "INC-01229",
+            "retry_count": 4,
+            "tags": [
+                "critical",
+                "production"
+            ]
+        },
+        {
+            "id": 231,
+            "timestamp": "2026-07-03T14:50:50Z",
+            "service": "payment",
+            "severity": "CRITICAL",
+            "message": "Connection timeout",
+            "affected_users": 8387,
+            "resolution_time_seconds": 1726,
+            "status": "pending",
+            "incident_id": "INC-01230",
+            "retry_count": 8,
+            "tags": [
+                "escalated",
+                "staging",
+                "critical"
+            ]
+        },
+        {
+            "id": 232,
+            "timestamp": "2026-07-03T15:51:51Z",
+            "service": "db",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 3287,
+            "resolution_time_seconds": 740,
+            "status": "pending",
+            "incident_id": "INC-01231",
+            "retry_count": 9,
+            "tags": [
+                "production",
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 233,
+            "timestamp": "2026-07-03T16:52:52Z",
+            "service": "auth",
+            "severity": "ERROR",
+            "message": "Authentication failed",
+            "affected_users": 1256,
+            "resolution_time_seconds": 464,
+            "status": "closed",
+            "incident_id": "INC-01232",
+            "retry_count": 7,
+            "tags": [
+                "critical",
+                "auto-resolved",
+                "staging"
+            ]
+        },
+        {
+            "id": 234,
+            "timestamp": "2026-07-03T17:53:53Z",
+            "service": "cdn",
+            "severity": "CRITICAL",
+            "message": "Connection timeout",
+            "affected_users": 7580,
+            "resolution_time_seconds": 3479,
+            "status": "open",
+            "incident_id": "INC-01233",
+            "retry_count": 9,
+            "tags": [
+                "auto-resolved",
+                "production"
+            ]
+        },
+        {
+            "id": 235,
+            "timestamp": "2026-07-03T18:54:54Z",
+            "service": "queue",
+            "severity": "INFO",
+            "message": "Database sync failed",
+            "affected_users": 8061,
+            "resolution_time_seconds": 1282,
+            "status": "open",
+            "incident_id": "INC-01234",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved",
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 236,
+            "timestamp": "2026-07-03T19:55:55Z",
+            "service": "api",
+            "severity": "CRITICAL",
+            "message": "Database sync failed",
+            "affected_users": 958,
+            "resolution_time_seconds": 737,
+            "status": "closed",
+            "incident_id": "INC-01235",
+            "retry_count": 4,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 237,
+            "timestamp": "2026-07-03T20:56:56Z",
+            "service": "monitoring",
+            "severity": "ERROR",
+            "message": "Configuration error",
+            "affected_users": 2147,
+            "resolution_time_seconds": 1405,
+            "status": "closed",
+            "incident_id": "INC-01236",
+            "retry_count": 4,
+            "tags": [
+                "staging",
+                "production"
+            ]
+        },
+        {
+            "id": 238,
+            "timestamp": "2026-07-03T21:57:57Z",
+            "service": "cache",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 1780,
+            "resolution_time_seconds": 1278,
+            "status": "pending",
+            "incident_id": "INC-01237",
+            "retry_count": 0,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 239,
+            "timestamp": "2026-07-03T22:58:58Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "Memory leak detected",
+            "affected_users": 5421,
+            "resolution_time_seconds": 3350,
+            "status": "pending",
+            "incident_id": "INC-01238",
+            "retry_count": 5,
+            "tags": [
+                "auto-resolved",
+                "critical"
+            ]
+        },
+        {
+            "id": 240,
+            "timestamp": "2026-07-03T23:59:59Z",
+            "service": "auth",
+            "severity": "CRITICAL",
+            "message": "Disk space low",
+            "affected_users": 8281,
+            "resolution_time_seconds": 1599,
+            "status": "pending",
+            "incident_id": "INC-01239",
+            "retry_count": 5,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 241,
+            "timestamp": "2026-07-03T00:00:00Z",
+            "service": "queue",
+            "severity": "CRITICAL",
+            "message": "Request rate exceeded",
+            "affected_users": 898,
+            "resolution_time_seconds": 2925,
+            "status": "open",
+            "incident_id": "INC-01240",
+            "retry_count": 2,
+            "tags": [
+                "critical"
+            ]
+        },
+        {
+            "id": 242,
+            "timestamp": "2026-07-03T01:01:01Z",
+            "service": "payment",
+            "severity": "ERROR",
+            "message": "Database sync failed",
+            "affected_users": 4105,
+            "resolution_time_seconds": 2734,
+            "status": "open",
+            "incident_id": "INC-01241",
+            "retry_count": 8,
+            "tags": [
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 243,
+            "timestamp": "2026-07-03T02:02:02Z",
+            "service": "api",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 9279,
+            "resolution_time_seconds": 1194,
+            "status": "pending",
+            "incident_id": "INC-01242",
+            "retry_count": 7,
+            "tags": [
+                "critical",
+                "staging"
+            ]
+        },
+        {
+            "id": 244,
+            "timestamp": "2026-07-03T03:03:03Z",
+            "service": "cdn",
+            "severity": "ERROR",
+            "message": "Connection timeout",
+            "affected_users": 5245,
+            "resolution_time_seconds": 1663,
+            "status": "pending",
+            "incident_id": "INC-01243",
+            "retry_count": 4,
+            "tags": [
+                "escalated",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 245,
+            "timestamp": "2026-07-03T04:04:04Z",
+            "service": "email",
+            "severity": "WARNING",
+            "message": "Connection timeout",
+            "affected_users": 6089,
+            "resolution_time_seconds": 2678,
+            "status": "closed",
+            "incident_id": "INC-01244",
+            "retry_count": 7,
+            "tags": [
+                "escalated",
+                "production",
+                "auto-resolved"
+            ]
+        },
+        {
+            "id": 246,
+            "timestamp": "2026-07-03T05:05:05Z",
+            "service": "cache",
+            "severity": "WARNING",
+            "message": "Connection timeout",
+            "affected_users": 1917,
+            "resolution_time_seconds": 1964,
+            "status": "closed",
+            "incident_id": "INC-01245",
+            "retry_count": 10,
+            "tags": [
+                "escalated"
+            ]
+        },
+        {
+            "id": 247,
+            "timestamp": "2026-07-03T06:06:06Z",
+            "service": "sms",
+            "severity": "ERROR",
+            "message": "Memory leak detected",
+            "affected_users": 7682,
+            "resolution_time_seconds": 2064,
+            "status": "pending",
+            "incident_id": "INC-01246",
+            "retry_count": 3,
+            "tags": [
+                "escalated",
+                "staging"
+            ]
+        },
+        {
+            "id": 248,
+            "timestamp": "2026-07-03T07:07:07Z",
+            "service": "monitoring",
+            "severity": "WARNING",
+            "message": "Service unavailable",
+            "affected_users": 7651,
+            "resolution_time_seconds": 813,
+            "status": "pending",
+            "incident_id": "INC-01247",
+            "retry_count": 4,
+            "tags": [
+                "auto-resolved",
+                "production",
+                "escalated"
+            ]
+        },
+        {
+            "id": 249,
+            "timestamp": "2026-07-03T08:08:08Z",
+            "service": "monitoring",
+            "severity": "INFO",
+            "message": "Configuration error",
+            "affected_users": 6122,
+            "resolution_time_seconds": 891,
+            "status": "pending",
+            "incident_id": "INC-01248",
+            "retry_count": 7,
+            "tags": [
+                "production",
+                "critical"
+            ]
+        },
+        {
+            "id": 250,
+            "timestamp": "2026-07-03T09:09:09Z",
+            "service": "auth",
+            "severity": "INFO",
+            "message": "Connection timeout",
+            "affected_users": 8204,
+            "resolution_time_seconds": 1376,
+            "status": "pending",
+            "incident_id": "INC-01249",
+            "retry_count": 5,
+            "tags": [
+                "staging",
+                "auto-resolved",
+                "escalated"
+            ]
+        }
+    ]
+}
