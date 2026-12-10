@@ -36,6 +36,16 @@ for i in range (len(num)):
         smallest = num[i]
 print (f" smallest num : {smallest}")
 
+# or u can do this way too 
+
+num = [10,25,5,40,15]
+
+num.sort()
+
+print (num[0])
+
+
+
 #print all num > 3
 
 num = [1,2,3,4,5]
