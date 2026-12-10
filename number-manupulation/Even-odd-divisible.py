@@ -57,3 +57,27 @@ for i in range (len(num)):
         odd.append(num[i])
 print (even)
 print(odd)
+
+
+##same but if u wanna count odd and even too 
+
+num = [1,2,3,4,5,6,7,8,9,10]
+
+even = []
+odd= []
+
+odd_count=0
+even_count=0
+
+for i in range (len(num)):
+    if num [i] % 2 ==0:
+        odd_count=odd_count+1
+        even.append(num[i])
+    else:
+        even_count=even_count+1
+        odd.append(num[i])
+print (even)
+print(odd)
+print(even_count)
+print(odd_count)
+        
