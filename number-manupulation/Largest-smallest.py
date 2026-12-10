@@ -9,6 +9,16 @@ for i in range (len(num)):
         largest = num[i]
 print (f" largest num : {largest}")   #print (largest) also works 
 
+
+# or u can do this way too 
+
+num = [10,25,5,40,15]
+
+num.sort()
+
+print (num[-1])
+
+
 ##ok can u pick 2nd largest ?
 num = [10,25,5,40,15]
 
