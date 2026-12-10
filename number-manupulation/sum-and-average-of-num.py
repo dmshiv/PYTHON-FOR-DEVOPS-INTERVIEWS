@@ -7,7 +7,7 @@ sum = 0
 for i in range(len(num)):
     sum = sum + num[i]
     
-print(total)
+print(sum)
 
 #then Average ?
 
