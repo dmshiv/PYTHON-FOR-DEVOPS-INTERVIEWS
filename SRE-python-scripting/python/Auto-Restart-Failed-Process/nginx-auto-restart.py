@@ -2,6 +2,7 @@
 import psutil ##prints all runiing processs
 import subprocess ##to run linux cmds 
 
+#print all running process with names 
 for process in psutil.process_iter(['name']): # process_iter( ) is fixed that function which fetches 
         #'name' ** tells  psutil to fetch the process name. ex u can fetech pid and name too ['pid' ,'name']
 
@@ -11,7 +12,7 @@ for process in psutil.process_iter(['name']): # process_iter( ) is fixed that fu
 #  200	sshd
 #  300	nginx 
         
-    if process.info['name'] == "nginx":
+    if process.info['name'] == "nginx": ##check for nginx in above 
 
         print("Nginx is running")
         break
