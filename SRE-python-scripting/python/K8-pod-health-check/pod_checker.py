@@ -3,8 +3,8 @@ import subprocess
 
 log_data = subprocess.run(
     ["kubectl", "get", "pods", "-A"],
-    capture_output=True,
-    text=True
+    capture_output=True,  ##CAPTURES the kube get ...output .........1
+    text=True   ##return captured output as normal readable string...2 and stores in log_data variable  
 )
 
 #     0         1            2         3
@@ -12,12 +12,9 @@ log_data = subprocess.run(
 # default     nginx-123     1/1     Running
 # default     payment-456   0/1     CrashLoopBackOff
 
-#kubectl get ...=> output => stored in log_data (variable)
-#and accessed by log_data.stdout
-
 error_counts = {}
 
-lines = log_data.stdout.strip().split("\n")
+lines = log_data.stdout.strip().split("\n")  ##log_data has content ot access it we need stdout 
 
 for line in lines:
 
