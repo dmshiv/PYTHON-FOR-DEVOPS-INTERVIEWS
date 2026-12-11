@@ -1,4 +1,4 @@
-
+#same like log parsing only  just 2 extra steps 
 import subprocess
 
 log_data = subprocess.run(
