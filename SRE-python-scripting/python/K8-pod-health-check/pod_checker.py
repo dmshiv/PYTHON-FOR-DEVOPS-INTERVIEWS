@@ -1,62 +1,50 @@
-# Import subprocess module
-# Allows Python to run Linux commands
+
 import subprocess
 
+log_data = subprocess.run(
+    ["kubectl", "get", "pods", "-A"],
+    capture_output=True,
+    text=True
+)
 
-# try block prevents script crash if kubectl fails
-try:
+#     0         1            2         3
+# NAMESPACE   NAME          READY   STATUS
+# default     nginx-123     1/1     Running
+# default     payment-456   0/1     CrashLoopBackOff
 
-    # Run kubectl command
-    #
-    # subprocess.run executes shell command
-    #
-    # capture_output=True
-    # captures terminal output into Python
-    #
-    # text=True
-    # converts output from bytes to normal string
-    result = subprocess.run(
-        ["kubectl", "get", "pods"],
-        capture_output=True,
-        text=True
-    )
+#kubectl get ...=> output => stored in log_data (variable)
+#and accessed by log_data.stdout
 
+error_counts = {}
 
-    # Store command output
-    output = result.stdout
+lines = log_data.stdout.strip().split("\n")
 
+for line in lines:
 
-    # Split output into lines
-    #
-    # Example:
-    # pod1 Running
-    # pod2 CrashLoopBackOff
-    #
-    # becomes list of lines
-    lines = output.splitlines()
+    if "CrashLoopBackOff" in line or "ImagePullBackOff" in line:
 
+        message = line.split()[1] + ", " + line.split()[3]
 
-    # Print heading
-    print("\nChecking unhealthy pods...\n")
+        if message in error_counts:
+            error_counts[message] += 1
 
+        else:
+            error_counts[message] = 1
 
-    # Loop through each line
-    for line in lines:
+# {
+#     "payment-456, CrashLoopBackOff": 3,
+#     "frontend-123, ImagePullBackOff": 1,
+#     "backend-789, CrashLoopBackOff": 1
+# }
+result = list(error_counts.items())
 
-        # Check for unhealthy pod states
-        if "CrashLoopBackOff" in line or "Error" in line:
+result.sort(key=lambda x:x[1] ,reverse = True)
+print (result[:3])    
 
-            # Print unhealthy pod info
-            print(line)
+# final output 
+# [
+#  ('payment-456, CrashLoopBackOff', 15),
+#  ('frontend-789, ImagePullBackOff', 10),
+#  ('backend-123, CrashLoopBackOff', 7)
+# ]
 
-
-# Handles kubectl not installed
-except FileNotFoundError:
-
-    print("kubectl command not found!")
-
-
-# Generic fallback exception handler
-except Exception as e:
-
-    print(f"Unexpected error: {e}")
