@@ -1,75 +1,32 @@
-# Import psutil library
-# Used for inspecting running processes
-import psutil
 
+import psutil ##prints all runiing processs
+import subprocess ##to run linux cmds 
 
-# Import subprocess module
-# Used for running Linux commands
-import subprocess
-
-
-# Name of process to monitor
-process_name = "nginx"
-
-
-# Variable to track process status
-process_running = False
-
-
-# Loop through all running processes
-#
-# process_iter fetches active system processes
 for process in psutil.process_iter(['name']):
 
-    try:
+#checks each  running process one by one     
+#  PID	Process name
+#  100	systemd
+#  200	sshd
+#  300	nginx 
+        
+    if process.info['name'] == "nginx":
 
-        # Check process name
-        #
-        # process.info returns process metadata
-        #
-        # Example:
-        # {'name': 'nginx'}
-        if process.info['name'] == process_name:
+        print("Nginx is running")
+        break
+  
+        
+     # found  300	nginx ........yes nginx is found and running  
+        
 
-            process_running = True
+## if no nginx found 
 
-            print(f"{process_name} is running.")
+else:
 
-            # Stop searching once process found
-            break
+    print("Nginx is NOT running")
 
+    subprocess.run(["systemctl", "restart", "nginx"])
 
-    # Some processes may terminate during iteration
-    # Prevents script crash
-    except (psutil.NoSuchProcess,
-            psutil.AccessDenied,
-            psutil.ZombieProcess):
-
-        pass
-
-
-# If process not running
-if not process_running:
-
-    print(f"{process_name} is NOT running!")
-
-    print(f"Restarting {process_name}...")
+    print("Nginx restarted")    
 
 
-    try:
-
-        # Restart service using systemctl
-        #
-        # Equivalent to:
-        # systemctl restart nginx
-        subprocess.run(
-            ["systemctl", "restart", process_name],
-            check=True
-        )
-
-        print(f"{process_name} restarted successfully.")
-
-
-    except subprocess.CalledProcessError:
-
-        print(f"Failed to restart {process_name}")
