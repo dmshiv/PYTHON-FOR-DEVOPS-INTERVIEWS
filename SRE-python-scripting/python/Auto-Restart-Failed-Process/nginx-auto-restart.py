@@ -2,7 +2,8 @@
 import psutil ##prints all runiing processs
 import subprocess ##to run linux cmds 
 
-for process in psutil.process_iter(['name']):
+for process in psutil.process_iter(['name']): # process_iter( ) is fixed that function which fetches 
+        #'name' ** tells  psutil to fetch the process name. ex u can fetech pid and name too ['pid' ,'name']
 
 #checks each  running process one by one     
 #  PID	Process name
