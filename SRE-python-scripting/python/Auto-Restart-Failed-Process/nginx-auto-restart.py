@@ -23,7 +23,7 @@ for process in psutil.process_iter(['name']): # process_iter( ) is fixed that fu
 
 ## if no nginx found 
 
-else:
+else:  ##we r implementing for-else not if -else 
 
     print("Nginx is NOT running")
 
@@ -32,3 +32,10 @@ else:
     print("Nginx restarted")    
 
 
+# Remember this simple rule:
+
+# For-else = Did the loop finish without a break?
+
+# If-else = Was the condition True or False?
+
+# That's the difference!
