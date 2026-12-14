@@ -2,13 +2,37 @@ import psutil
 
 cpu_usage = psutil.cpu_percent(interval=1)
 
-print(f"\nCurrent CPU Usage: {cpu_usage}%")
+print(f"CPU usage = {cpu_usage}%")
 
 if cpu_usage > 80:
-    print("WARNING: High CPU Usage!")
+    print("WARNING: High CPU usage!")
 else:
     print("CPU usage normal")
 
+
+
+import psutil
+
+mem_usage = psutil.virtual_memory().percent
+
+print(f"Memory usage = {mem_usage}%")
+
+if mem_usage > 80:
+    print("WARNING: High memory usage!")
+else:
+    print("Memory usage normal")
+
+
+import psutil
+
+disk_usage = psutil.disk_usage('/').percent
+
+print(f"Disk usage = {disk_usage}%")
+
+if disk_usage > 80:
+    print("WARNING: High disk usage!")
+else:
+    print("Disk usage normal")
 
 # This works perfectly fine.
 # 2. Then why do we use try-except?
