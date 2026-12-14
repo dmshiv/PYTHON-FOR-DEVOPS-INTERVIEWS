@@ -1,34 +1,21 @@
-# Import psutil library
-# psutil helps us fetch system metrics like CPU, memory, disk etc.
 import psutil
 
+cpu_usage = psutil.cpu_percent(interval=1)
 
-# try block prevents script from crashing unexpectedly
-try:
+print(f"\nCurrent CPU Usage: {cpu_usage}%")
 
-    # Get current CPU usage percentage
-    # interval=1 means:
-    # monitor CPU usage for 1 second before returning value
-    cpu_usage = psutil.cpu_percent(interval=1)
-
-    # Print current CPU usage
-    print(f"\nCurrent CPU Usage: {cpu_usage}%")
-
-    # Check if CPU usage is greater than 80%
-    # 80 is common warning threshold in production systems
-    if cpu_usage > 80:
-
-        # Alert message for high CPU usage
-        print("WARNING: High CPU Usage!")
-
-    else:
-
-        # CPU usage within safe limits
-        print("CPU usage normal")
+if cpu_usage > 80:
+    print("WARNING: High CPU Usage!")
+else:
+    print("CPU usage normal")
 
 
-# Generic exception handler
-# Catches unexpected runtime errors
-except Exception as e:
+# This works perfectly fine.
+# 2. Then why do we use try-except?
+# Imagine the following situations:
+# - The psutil library is not installed.
+# - The script encounters a permission issue.
+# - An unexpected runtime error occurs while fetching metrics.
+# Without exception handling, Python will stop execution and display a traceback.
 
-    print(f"Unexpected error: {e}")
+# With try-except, we can handle the error gracefully.
