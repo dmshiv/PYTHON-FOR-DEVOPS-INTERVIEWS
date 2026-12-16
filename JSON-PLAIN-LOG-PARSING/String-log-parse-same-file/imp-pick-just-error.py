@@ -32,6 +32,10 @@ for line in lines:
     if "ERROR" in line:
         # Split the line by "ERROR " to isolate the message on the right side
         message = line.split("ERROR ")[1] ## i want all after error 
+        
+# *****VVV hey if u r targeting only one ERROR then u can use  line.split("ERROR ")[1] which is easy 
+# if u r targetting 2 things ERROR ,WARN ..etc then u need to do line.split()[3]+ " ,"+.....like that 
+        
 
 #line = "2024-01-15 08:23:05 ERROR Timeout connecting to 10.1.2.1"
 
