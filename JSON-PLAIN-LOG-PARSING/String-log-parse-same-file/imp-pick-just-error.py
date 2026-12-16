@@ -31,7 +31,7 @@ for line in lines:
     # We only care about lines containing "ERROR"
     if "ERROR" in line:
         # Split the line by "ERROR " to isolate the message on the right side
-        message = line.split("ERROR ")[1]
+        message = line.split("ERROR ")[1] ## i want all after error 
 
 #line = "2024-01-15 08:23:05 ERROR Timeout connecting to 10.1.2.1"
 
