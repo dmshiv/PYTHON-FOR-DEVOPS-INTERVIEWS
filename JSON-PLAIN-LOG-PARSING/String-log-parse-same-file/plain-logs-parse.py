@@ -14,7 +14,9 @@ lines = log_data.strip().split("\n")
 for line in lines:
     # Check for both ERROR and WARN
     if "ERROR" in line or "WARN" in line:
-        message = (line.split()[3] + "," + line.split()[4])
+        message = line.split()[3] + "," + line.split()[4]  ## if u need empty sapce u just do " "
+
+        ## ***vvvv as we r doing error and warn both u have to do like this only line.split()[3] + "," + line.split()[4]
 
 #2026-05-19  04:12:03,415 [ERROR] IP:10.0.4.12 Status:500 URL:/api/v1/telemetry
 #         Output of 
