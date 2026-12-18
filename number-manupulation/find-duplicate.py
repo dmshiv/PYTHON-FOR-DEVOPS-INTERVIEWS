@@ -1,10 +1,11 @@
-numbers = [1, 2, 5, 6, 7, 3, 8, 5]
+numbers = [1, 2, 5, 6, 7, 3,3, 8]
 
-for num in numbers:
-    if numbers.count(num) > 1:
+for i in range (len(numbers)):
+    for j in range (i+1 ,len(numbers)):
+        if numbers[i]==numbers[j]:
+            print (numbers[i])
+            
+##now how can print all just uniq values with out duplicate?
 
-#print(numbers.count(5)) 2 times and thats > 1 so mark it has duplicte 
-
-
-        print(num)
-        break
+uniq = set(numbers)
+print(uniq)
