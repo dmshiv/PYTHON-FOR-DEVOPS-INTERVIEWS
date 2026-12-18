@@ -49,9 +49,5 @@ print(list(duplicates))
 
 hosts = ["web-01", "web-02", "web-01", "web-03", "web-02"]
 
-unq = list (dict.fromkeys (hosts)                    )
-print(unq)
-# Output: ['web-01', 'web-02', 'web-03']
-#ython dictionaries cannot have duplicate keys and preserve insertion order in 
-#modern Python versions. 
-#Passing a list through dict.fromkeys() strips duplicates while keeping order intact.
+uniq = set(hosts)
+print(uniq)
