@@ -80,51 +80,44 @@ print(x)
 
 ##list comprehension with string WITH " "
 
-x = ["1" , "2" ,"3" , "4"]
+num = ["1","2","3"]
 
-doubling_the_list = [ele * 2 for ele in x]
-
-print (doubling_the_list)
-
+for i in range (len(num)):
+    num[i] = num[i] * 2
+    print(num[i])
 
 # o/p "1" *2 = 11 / "2" * 2 = 22 why ? " " is a string 
 
 #   1   * 2 = 2 why ? cause interger 
 
 
-## list comprehension with interger NO " "
+## lets mutiply our iist with *2 how ?**********VVVVV
+num = [1,2,3]
 
-x = [1 , 2]
-
-doubling_the_list = [ele * 2 for ele in x]
-
-#do ele * 2 and u can find ele in x
-print (doubling_the_list)
+for i in range (len(num)):
+    num[i] = num[i] * 2
+    print(num[i])
 
 ##print items with postions? ##########VVVVV
 
-x = ["1" , "4" ,"3" , "2"]
+num = [1,2,3]
 
-for index, ele in enumerate(x):
-
-    #enumaerate does this 
-      # index ,ele
-      #  (0, "1")
-      #  (1, "2")
-      #  (2, "3")
-
-#now u have to print index and number 
-  print(index,ele)
+for i in range (len(num)):
+    num[i] = num[i] *2
+    print(i,num[i])
+    
+    #  i = 0 => at 0 we have num =1 ...num[0] => 1 ...1^2  so it becomes 0 ,1
+    #  i = 1 =>at 1 we have num=2......num[1] => 2....2^2  so it becomes 0 ,4
+        
 
  #paring up 2 lists 
 
-x= ["Narender", "Asha", "Ravi"]
-y= [30, 25, 40]
+score = [90,23,35]
 
-for x, y in zip (x,y):
- print(x,y)
+students = ["ram","sham","kam"]
 
-
+for i in range (len(score)):
+    print(score[i] , students[i])
 
 
 
