@@ -10,13 +10,15 @@ print(x.values())
 ##list all pairs with items ()
 
 x = {"name": "Narender", "age": 30}
-for index, ele in x.items():
-    print(index ,ele)
+
+for key ,val in x.items():
+    print(key,val)
 
     # name Narender
     #    age 30
 
 #nested dictionary 
     
-    x= { "   name      " :  " jack  "       ,      " age       "  :   "  89  " , "add" :    { "city":"hyd"            }       }
-    print(x["add"]["city"])
+  x = {"name": "jack", "age": "89", "add": {"city": "hyd"}}
+
+print(x["add"]["city"])
