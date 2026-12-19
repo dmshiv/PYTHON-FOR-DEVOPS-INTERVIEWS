@@ -7,11 +7,13 @@ print(x)
 #lests add new num to tuple yes 1 2 3 remain same cant change ofcour u can add new 
 #yes tuple can have duplicate values lile 1 ,2 ,2 ..etc its solid u cant change it only add new .***
 
-x = ("1" , "2" ,"3" , "4")
-
-new = x+("5",)
-
+x= (1,2,3)
+new = x+(4,)
+print(x)
 print (new)
+
+# (1, 2, 3)  # original 
+# (1, 2, 3, 4) ##complete new 
 
 
 Python Collections: List vs Tuple vs Set
